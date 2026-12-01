@@ -1,0 +1,1105 @@
+[
+  {
+    "id": "folo-1400425392094740481",
+    "title": "XXL-AI v1.8.0 发布｜AI 应用开发平台（可观测、定时任务、长期记忆强化）",
+    "url": "https://www.oschina.net/news/503886",
+    "content": "Release Notes 【本地版（Desk 桌面端）】\n\n1、【观测】可观测性增强：观测面板 新增「会话信息」Tab，集中展示会话设置、会话统计、Token 用量、上下文已用及会话摘要等；会话观测面板同时支持观测会话消息与模型通讯，便于调试和优化Agent行为；\n\n2…",
+    "source": "开源中国-全部 - 许雪里",
+    "sourceId": "folo-ai-list-240737517462121472",
+    "category": "software",
+    "publishedAt": "2026-11-29T16:05:06.158Z",
+    "fetchedAt": "2026-11-30T23:58:45.101Z",
+    "eventKey": "xxl-ai-发布｜ai-应用开发平台-可观测-定时任务-长期记忆强化",
+    "normalizedTitle": "xxl-ai v1 8 0 发布｜ai 应用开发平台 可观测 定时任务 长期记忆强化",
+    "duplicateCount": 2,
+    "sourceCount": 2,
+    "representativeSources": [
+      "V2EX - 技术 - xuxueli",
+      "开源中国-全部 - 许雪里"
+    ],
+    "preFilterScore": 138.795968306158
+  },
+  {
+    "id": "folo-1401024038561656839",
+    "title": "Spring AI Alibaba 2.1.0 版本正式发布",
+    "url": "https://www.v2ex.com/t/1261087#reply0",
+    "content": "Spring AI Alibaba 2.1.0 版本正式发布 https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.0\n\n增加了类似 Jev 这种决策模型\n Modern MCP\n 工具调用确认(HITL…",
+    "source": "V2EX - 技术 - mmdsun",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "software",
+    "publishedAt": "2026-11-30T14:35:58.506Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "spring-alibaba-版本正式发布",
+    "normalizedTitle": "spring ai alibaba 2 1 0 版本正式发布",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - mmdsun"
+    ],
+    "preFilterScore": 52.796049358506
+  },
+  {
+    "id": "folo-1401509040697036805",
+    "title": "Writing a paper is no longer a signal",
+    "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+    "content": "Comments on Hacker News | Source",
+    "source": "Hacker News",
+    "sourceId": "folo-ai-list-52325519371718656",
+    "category": "tech",
+    "publishedAt": "2026-11-30T13:27:13.728Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "writing-paper-longer-signal",
+    "normalizedTitle": "writing a paper is no longer a signal",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Hacker News"
+    ],
+    "preFilterScore": -56.203954766272
+  },
+  {
+    "id": "folo-1400804352494432269",
+    "title": "“上有老下有小”：夹心一代面临的沉重现实",
+    "url": "https://cn.wsj.com/articles/sandwich-generation-personal-stories-769725de",
+    "content": "About 17 million Americans are \"sandwich generation\" caregivers, supporting both aging parents and children. While the term is familiar, today's caregiving demands and financial pressures are more severe than in the past.",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "tech",
+    "publishedAt": "2026-11-30T11:28:00.589Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "“上有老下有小”-夹心一代面临的沉重现实",
+    "normalizedTitle": "“上有老下有小” 夹心一代面临的沉重现实",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 222.796038080589
+  },
+  {
+    "id": "folo-1401125706863128576",
+    "title": "The Third Cup: Still Unfinished Things",
+    "url": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
+    "content": "A Young Visitor, an Old Story, and a Conversation That Continues. It was a quiet Monday afternoon at the café.\n\nI was sitting behind the…",
+    "source": "dev.to top (week) - xulingfeng",
+    "sourceId": "folo-ai-list-151151136731356160",
+    "category": "tech",
+    "publishedAt": "2026-11-30T11:16:16.466Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "third-cup-still-unfinished-things",
+    "normalizedTitle": "the third cup still unfinished things",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "dev.to top (week) - xulingfeng"
+    ],
+    "preFilterScore": 138.796037376466
+  },
+  {
+    "id": "folo-1400753973803102210",
+    "title": "GLM5.4 vs DeepSeek4.1F1017",
+    "url": "https://www.v2ex.com/t/1261039#reply2",
+    "content": "最近 gemini 一直是大热门，但是对于国内环境以及综合价格而言，我觉得国模才是值得讨论的，借着 GLM5.4 发布，我简单测试了一下公司的屎山下两个国产模型的表现。 环境：Windows11 DeepSeek Harness 版本 V0.2.2-rc.5\n项目：PHP7.4…",
+    "source": "V2EX - 技术 - air93610",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "ai",
+    "publishedAt": "2026-11-30T11:02:51.026Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "glm5-deepseek4-1f1017",
+    "normalizedTitle": "glm5 4 vs deepseek4 1f1017",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - air93610"
+    ],
+    "preFilterScore": 51.796036571026
+  },
+  {
+    "id": "folo-1400753806517403648",
+    "title": "What Actually Makes a Startup Defensible? | Andrey Fradkin",
+    "url": "https://a16z.simplecast.com/episodes/what-actually-makes-a-startup-defensible-andrey-fradkin-jm3UQSDA",
+    "content": "Economist Andrey Fradkin and a16z’s Martin Casado compare startup claims about defensibility—network effects, flywheels, and data moats—with economists’ view of competition. They explain when network effects are genuine, why marketplaces and platforms can build durable advantages, and why a feedback loop alone does not create a moat. They also note that in fast-growing or new markets, focusing on defensibility too early can cause investors to miss strong companies while technology, business models, and competition are still forming.",
+    "source": "The a16z Show - content+a16zpodcast@a16z.com (Martin Casado, Andrey Fradkin)",
+    "sourceId": "folo-ai-list-43255084704601095",
+    "category": "business",
+    "publishedAt": "2026-11-30T11:00:00.615Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "what-actually-makes-startup-defensible-andrey",
+    "normalizedTitle": "what actually makes a startup defensible andrey fradkin",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "The a16z Show - content+a16zpodcast@a16z.com (Martin Casado, Andrey Fradkin)"
+    ],
+    "preFilterScore": 539.796036400615
+  },
+  {
+    "id": "folo-1400753973803102212",
+    "title": "claude 和 cc switch ，auto 模式无效的问题",
+    "url": "https://www.v2ex.com/t/1261037#reply2",
+    "content": "使用 cc switch 接入第三方 api，使用 claude，使用 auto 模式时。一直提示下面错误，导致无法使用，yes 确认按到手抽筋。感谢各位大神，有没有遇到这种问题，如何解决，谢谢。  Auto mode can't check actions in this…",
+    "source": "V2EX - 技术 - manbudezhu",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "ai",
+    "publishedAt": "2026-11-30T10:59:20.168Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "claude-switch-auto-模式无效的问题",
+    "normalizedTitle": "claude 和 cc switch auto 模式无效的问题",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - manbudezhu"
+    ],
+    "preFilterScore": 49.796036360168
+  },
+  {
+    "id": "folo-1401509060376821765",
+    "title": "供应链称苹果 iPhone Duo 近期小幅减产 苹果未回应",
+    "url": "https://readhub.cn/topic/8yTjzZN8fHE",
+    "content": "首代苹果折叠屏手机 iPhone Duo 近期遭遇小幅减产，向苹果求证未获回应。有接近供应链人士称暂未看到苹果下调其出货目标，即便减产属实，因该机型销量占苹果年出货量不足 5%，也不会影响整体出货量。该机型今年原定出货目标约 600 万台，10 月加单后上调至 800 万至…",
+    "source": "Readhub - 每日早报 - 界面",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "tech",
+    "publishedAt": "2026-11-30T10:40:43.098Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "供应链称苹果-iphone-duo-近期小幅减产-苹果未回应",
+    "normalizedTitle": "供应链称苹果 iphone duo 近期小幅减产 苹果未回应",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 界面"
+    ],
+    "preFilterScore": 139.796035243098
+  },
+  {
+    "id": "folo-1400753973803102209",
+    "title": "谷歌邮箱注册难度直线上升了",
+    "url": "https://www.v2ex.com/t/1261032#reply10",
+    "content": "之前注册后，都是没啥问题直接使用的。 最近发现新注册的账号必须手机扫码发验证码进行验证，而且老的账号登录时也会让你验证，这是风控变严了吗？\n\n有没有老哥抬一手，教一下比较安全的注册谷歌邮箱的办法啊。",
+    "source": "V2EX - 技术 - AnQiYang",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "tech",
+    "publishedAt": "2026-11-30T10:25:56.136Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "谷歌邮箱注册难度直线上升了",
+    "normalizedTitle": "谷歌邮箱注册难度直线上升了",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - AnQiYang"
+    ],
+    "preFilterScore": 10.796034356136
+  },
+  {
+    "id": "folo-1401255654990991366",
+    "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+    "url": "https://github.com/maam00/fujikit",
+    "content": "Comments on Hacker News | Source",
+    "source": "Hacker News",
+    "sourceId": "folo-ai-list-52325519371718656",
+    "category": "software",
+    "publishedAt": "2026-11-30T10:08:05.570Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "fujikit-open-source-fujifilm-x-series-protocol-spec",
+    "normalizedTitle": "fujikit – open-source fujifilm x-series protocol spec swift sdk and cli",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Hacker News"
+    ],
+    "preFilterScore": -56.20396671443
+  },
+  {
+    "id": "folo-1400672164138479634",
+    "title": "技嘉科技：已将据报在中国发现的受出口限制英伟达芯片追溯至马来西亚客户",
+    "url": "https://cn.wsj.com/articles/gigabytetraces-banned-nvidia-chips-reportedly-found-in-china-to-customer-in-malaysia-366ab5a7",
+    "content": "该声明是为回应彭博的一篇报道。报道称，尽管华盛顿实施了出口限制，英伟达最尖端的产品之一仍被安装在上海一家数据中心。",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "tech",
+    "publishedAt": "2026-11-30T09:56:00.662Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "技嘉科技-已将据报在中国发现的受出口限制英伟达芯片追溯至马来西亚客户",
+    "normalizedTitle": "技嘉科技 已将据报在中国发现的受出口限制英伟达芯片追溯至马来西亚客户",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 58.796032560662
+  },
+  {
+    "id": "folo-1400663547947528192",
+    "title": "[开源自荐] 因为不放心未完全开源的 Agent Browser，我决定自己做一个完全开源的浏览器",
+    "url": "https://www.v2ex.com/t/1261019#reply4",
+    "content": "最近一段时间，我一直在关注 Agent Browser 这个方向。 像 Browser OS、Ego（Lite）这样的项目，都让我看到了 AI Agent 与浏览器结合的潜力。但与此同时，我也有一个比较在意的问题：\n\n浏览器是一个非常特殊的软件，它掌握着我们的 Cookie…",
+    "source": "V2EX - 技术 - seeksky",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "software",
+    "publishedAt": "2026-11-30T09:42:02.976Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "开源自荐-因为不放心未完全开源的-agent-browser-我决定自己做一个完全开源的浏览器",
+    "normalizedTitle": "开源自荐 因为不放心未完全开源的 agent browser 我决定自己做一个完全开源的浏览器",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - seeksky"
+    ],
+    "preFilterScore": 49.796031722976
+  },
+  {
+    "id": "folo-1400663547947528198",
+    "title": "开源了一个自己写的 DNS 让各位看看有没什么优化点",
+    "url": "https://www.v2ex.com/t/1261014#reply1",
+    "content": "被 bind 的 vscode 域名转发到崩溃以后，市面上各种开源都试过了不好用。花了 1 年时间手搓了这么个 DNS。 在公司跟朋友公司里稳定运行半年以上了，公司里日常 600+QPS/s 随便扛，在不严谨测试下试过 4-6W QPS\n 架构灵感来源自阿里融合 DNSV2…",
+    "source": "V2EX - 技术 - zcchann",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "software",
+    "publishedAt": "2026-11-30T09:35:40.287Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "开源了一个自己写的-dns-让各位看看有没什么优化点",
+    "normalizedTitle": "开源了一个自己写的 dns 让各位看看有没什么优化点",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - zcchann"
+    ],
+    "preFilterScore": 49.796031340287
+  },
+  {
+    "id": "folo-1400663547947528197",
+    "title": "Google CEO Sundar Pichai 回应 Antigravity 相关封号：系自动安全风控触发，明天起扩大短信验证范围",
+    "url": "https://www.v2ex.com/t/1261013#reply1",
+    "content": "刚刷到 Pichai 的 tweet。 他把临时锁号归因于自动安全信号，否认和 Antigravity 用量有关，还顺便宣布明天起扩大短信验证范围，缩短自助处理耗时。 最近看到 Antigravity 误伤正常开发者和重度用户的情况不少。\n\n发帖时间显示是 2026 年 11 月…",
+    "source": "V2EX - 技术 - thlynn",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "software",
+    "publishedAt": "2026-11-30T09:31:05.848Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "google-ceo-sundar-pichai-antigravity-相关封号",
+    "normalizedTitle": "google ceo sundar pichai 回应 antigravity 相关封号 系自动安全风控触发 明天起扩大短信验证范围",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - thlynn"
+    ],
+    "preFilterScore": 52.796031065848
+  },
+  {
+    "id": "folo-1401131894988263424",
+    "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+    "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+    "content": "Comments on Hacker News | Source",
+    "source": "Hacker News",
+    "sourceId": "folo-ai-list-52325519371718656",
+    "category": "software",
+    "publishedAt": "2026-11-30T09:23:22.163Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "anthropic-pausing-release-advanced-models-improve",
+    "normalizedTitle": "anthropic is pausing the release of advanced ai models to improve safety",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Hacker News"
+    ],
+    "preFilterScore": -56.203969397837
+  },
+  {
+    "id": "folo-1400663547947528206",
+    "title": "写了一个管理 RackNerd VPS 的 Android 端开源工具",
+    "url": "https://www.v2ex.com/t/1261004#reply0",
+    "content": "RackNerd 的 ctrl 面板在手机上用着挺麻烦，我把自己那两台小鸡的管理需求用 DS 搓了一个原生 Android App。 做了什么\n\n多台 VPS 并存，列表页直接看到在线状态、IP、系统、流量/内存/磁盘占比\n开机 / 重启 / 关机，带二次确认，点完自动刷新状态…",
+    "source": "V2EX - 技术 - markherd",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "software",
+    "publishedAt": "2026-11-30T09:19:19.543Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "写了一个管理-racknerd-vps-android-端开源工具",
+    "normalizedTitle": "写了一个管理 racknerd vps 的 android 端开源工具",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - markherd"
+    ],
+    "preFilterScore": 51.796030359543
+  },
+  {
+    "id": "folo-1400663547947528196",
+    "title": "gpt6.1 sol 逆势翻盘了",
+    "url": "https://www.v2ex.com/t/1261001#reply5",
+    "content": "一周从 55 分干到 85 分，是 6.2 太拉垮了吗，今天刚更新的数据：https://highworth.ai/zh/models/gpt-6-1-sol",
+    "source": "V2EX - 技术 - patiman",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "ai",
+    "publishedAt": "2026-11-30T09:14:22.389Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "gpt6-sol-逆势翻盘了",
+    "normalizedTitle": "gpt6 1 sol 逆势翻盘了",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - patiman"
+    ],
+    "preFilterScore": -9.203969937611
+  },
+  {
+    "id": "folo-1401287590220312577",
+    "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
+    "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
+    "content": "There's a lot of talk about how AI is changing the job market and how coding agents can now do things that used to take senior developers…",
+    "source": "dev.to top (week) - Sylwia Laskowska",
+    "sourceId": "folo-ai-list-151151136731356160",
+    "category": "business",
+    "publishedAt": "2026-11-30T08:33:45.903Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "everyone-can-code-now-tips-becoming",
+    "normalizedTitle": "everyone can code now 8 tips for becoming a senior developer in the ai era",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "dev.to top (week) - Sylwia Laskowska"
+    ],
+    "preFilterScore": 139.796027625903
+  },
+  {
+    "id": "folo-1401509060376821766",
+    "title": "阿里云宣布虚拟数字人停止新购，将于 2027 年 11 月底全面下线",
+    "url": "https://readhub.cn/topic/8yTUGv7ulgl",
+    "content": "阿里云宣布旗下「阿里云虚拟数字人」即日起停止新购服务，将于 2027 年 11 月 30 日全面停止运营，标志着其在 AI 应用层进一步收缩自研标准化工具，转向生态合作模式。根据退场安排，存量客户可正常使用至服务周期结束，2027 年 5 月 31 日起停止客户续订及产品版本更新…",
+    "source": "Readhub - 每日早报 - IT 之家",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "ai",
+    "publishedAt": "2026-11-30T08:00:18.810Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "阿里云宣布虚拟数字人停止新购-2027-月底全面下线",
+    "normalizedTitle": "阿里云宣布虚拟数字人停止新购 将于 2027 年 11 月底全面下线",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - IT 之家"
+    ],
+    "preFilterScore": 142.79602561881
+  },
+  {
+    "id": "folo-1401193332633219072",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "content": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it…",
+    "source": "OpenAI News",
+    "sourceId": "folo-ai-list-106709235749293065",
+    "category": "ai",
+    "publishedAt": "2026-11-30T08:00:00.224Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "netomi-unlocks-agentic-web-enterprise",
+    "normalizedTitle": "netomi unlocks the agentic web for the enterprise",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "OpenAI News"
+    ],
+    "preFilterScore": 142.796025600224
+  },
+  {
+    "id": "folo-1401255654990991372",
+    "title": "Cryptanalytic result from Anthropic: paper title leaked",
+    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+    "content": "Comments on Hacker News | Source",
+    "source": "Hacker News",
+    "sourceId": "folo-ai-list-52325519371718656",
+    "category": "tech",
+    "publishedAt": "2026-11-30T07:41:36.496Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "cryptanalytic-result-anthropic-paper-title-leaked",
+    "normalizedTitle": "cryptanalytic result from anthropic paper title leaked",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Hacker News"
+    ],
+    "preFilterScore": -56.203975503504
+  },
+  {
+    "id": "folo-1400490580319957006",
+    "title": "航校飞机频频丧失动力，根源是一种蓝色黏稠物",
+    "url": "https://cn.wsj.com/articles/blue-goo-flight-school-plane-crash-364acde2",
+    "content": "A small team at Auburn University helped uncover a design flaw affecting about 8,000 aircraft worldwide. The flaw involves a blue, viscous substance that causes flight school planes to frequently lose engine power.",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "tech",
+    "publishedAt": "2026-11-30T06:41:00.726Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "航校飞机频频丧失动力-根源是一种蓝色黏稠物",
+    "normalizedTitle": "航校飞机频频丧失动力 根源是一种蓝色黏稠物",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 215.796020860726
+  },
+  {
+    "id": "folo-1400490580319957005",
+    "title": "一想到删照片就焦虑？你可能是数字囤积者",
+    "url": "https://cn.wsj.com/articles/digital-hoarding-cybersecurity-risks-ac8514a0",
+    "content": "长期囤积旧文件和未读邮件、不愿清理，可能增加遭受黑客攻击的风险。",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "tech",
+    "publishedAt": "2026-11-30T06:21:00.157Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "一想到删照片就焦虑-你可能是数字囤积者",
+    "normalizedTitle": "一想到删照片就焦虑 你可能是数字囤积者",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 33.796019660157
+  },
+  {
+    "id": "folo-1400490580319957003",
+    "title": "印度种姓普查掀起平权政策政治角力",
+    "url": "https://cn.wsj.com/articles/%E5%8D%B0%E5%BA%A6%E7%A7%8D%E5%A7%93%E6%99%AE%E6%9F%A5%E6%8E%80%E8%B5%B7%E5%B9%B3%E6%9D%83%E6%94%BF%E7%AD%96%E6%94%BF%E6%B2%BB%E8%A7%92%E5%8A%9B-eed982ad",
+    "content": "India's government is conducting a large-scale caste census, which has triggered political friction over job and education quotas.",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "politics",
+    "publishedAt": "2026-11-30T05:52:00.758Z",
+    "fetchedAt": "2026-11-30T23:58:38.257Z",
+    "eventKey": "印度种姓普查掀起平权政策政治角力",
+    "normalizedTitle": "印度种姓普查掀起平权政策政治角力",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 131.796017920758
+  },
+  {
+    "id": "folo-1400490580319957009",
+    "title": "韩国股市大涨，此前数十亿美元资金催缴计划启动以稳定市场",
+    "url": "https://cn.wsj.com/articles/south-korea-initiates-multibillion-dollar-capital-call-to-stabilize-markets-389145d0",
+    "content": "South Korea has called on financial institutions to pay previously pledged contributions to a market stabilization fund established six years ago. The move reflects growing concern over volatility in the country's stock market.",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "business",
+    "publishedAt": "2026-11-30T05:33:00.646Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "韩国股市大涨-此前数十亿美元资金催缴计划启动以稳定市场",
+    "normalizedTitle": "韩国股市大涨 此前数十亿美元资金催缴计划启动以稳定市场",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 228.796016780646
+  },
+  {
+    "id": "folo-1401509060376821767",
+    "title": "谷歌回应封号争议：AI 违规不会连坐主账号 将减少误报",
+    "url": "https://readhub.cn/topic/8yTEZ539JV5",
+    "content": "开发者 Noah 称自己因使用谷歌编程工具 Antigravity 时遇身份核验未及时提交，导致谷歌账号被封，因谷歌多服务绑定同一账号，引发网友担忧并转发吐槽。开发者 Ed Andersen 也分享自己付款时 Google Payments 账号被冻结，连带 AdSense…",
+    "source": "Readhub - 每日早报 - 格隆汇",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "software",
+    "publishedAt": "2026-11-30T05:30:23.679Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "谷歌回应封号争议-违规不会连坐主账号-将减少误报",
+    "normalizedTitle": "谷歌回应封号争议 ai 违规不会连坐主账号 将减少误报",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 格隆汇"
+    ],
+    "preFilterScore": 139.796016623679
+  },
+  {
+    "id": "folo-1401255941428404224",
+    "title": "获批！多条第二高铁，来了",
+    "url": "https://www.36kr.com/p/4091712932280966",
+    "content": "China is building second high-speed rail lines between major city pairs, including Shanghai-Hangzhou, Chengdu-Chongqing, Beijing-Shanghai, and Guangzhou-Shenzhen, due to severe capacity saturation on existing routes. The new Shanghai-Hangzhou line spans 223.7 kilometers with eight stations and is scheduled around 2025-2027. The Chengdu-Chongqing middle line will reach 400 km/h and cut travel to 50 minutes. These projects alleviate overcrowding, reduce commute times, and support economic integration in megacity regions where population and travel demand continue growing rapidly.",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "tech",
+    "publishedAt": "2026-11-30T04:17:56.128Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "多条第二高铁",
+    "normalizedTitle": "获批 多条第二高铁 来了",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 585.796012276128
+  },
+  {
+    "id": "folo-1400317127176515594",
+    "title": "稳定的就业市场为何让人如此沮丧？",
+    "url": "https://cn.wsj.com/articles/%E7%A8%B3%E5%AE%9A%E7%9A%84%E5%B0%B1%E4%B8%9A%E5%B8%82%E5%9C%BA%E4%B8%BA%E4%BD%95%E8%AE%A9%E4%BA%BA%E5%A6%82%E6%AD%A4%E6%B2%AE%E4%B8%A7-0fce0184",
+    "content": "Nearly everyone who wants work has a job, but beneath the surface, stalled job mobility means workers stay in the same roles longer and vacancies are rarer.",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "tech",
+    "publishedAt": "2026-11-30T04:10:00.157Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "稳定的就业市场为何让人如此沮丧",
+    "normalizedTitle": "稳定的就业市场为何让人如此沮丧",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 157.796011800157
+  },
+  {
+    "id": "folo-1401509060376821768",
+    "title": "路易威登据悉计划更换中国区 CEO",
+    "url": "https://readhub.cn/topic/8yT4YSRYvJK",
+    "content": "路易威登中国销售额大幅下滑之际，该奢侈品巨头准备在这一关键市场换帅，现任中国大陆总裁兼首席执行官 Daniel DiCicco 上任不足两年。知情人士称换帅有多重因素，包括 LVMH 对旗舰品牌路易威登的业绩不满，以及 DiCicco 的个人意愿，LVMH…",
+    "source": "Readhub - 每日早报 - 格隆汇",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "tech",
+    "publishedAt": "2026-11-30T03:54:20.707Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "路易威登据悉计划更换中国区-ceo",
+    "normalizedTitle": "路易威登据悉计划更换中国区 ceo",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 格隆汇"
+    ],
+    "preFilterScore": 130.796010860707
+  },
+  {
+    "id": "folo-1400317127176515596",
+    "title": "智能眼镜正走进职场，你的办公室准备好了吗？",
+    "url": "https://cn.wsj.com/articles/%E6%99%BA%E8%83%BD%E7%9C%BC%E9%95%9C%E6%AD%A3%E8%B5%B0%E8%BF%9B%E8%81%8C%E5%9C%BA-%E4%BD%A0%E7%9A%84%E5%8A%9E%E5%85%AC%E5%AE%A4%E5%87%86%E5%A4%87%E5%A5%BD%E4%BA%86%E5%90%97-926c1cdf",
+    "content": "Smart glasses are entering workplaces, making covert recording easy and creating distinct privacy and legal risks for employers. Organizations should assess these risks and prepare appropriate policies before adoption.",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "tech",
+    "publishedAt": "2026-11-30T03:36:00.487Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "智能眼镜正走进职场-你的办公室准备好了吗",
+    "normalizedTitle": "智能眼镜正走进职场 你的办公室准备好了吗",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 219.796009760487
+  },
+  {
+    "id": "folo-1400317127176515609",
+    "title": "越来越多美国人独自养老，四个人分享应对之道",
+    "url": "https://cn.wsj.com/articles/aging-alone-advice-seniors-621488ab",
+    "content": "独自度过老年的人要面对的挑战更多。我们询问了四位独自养老者，了解他们如何应对。",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "tech",
+    "publishedAt": "2026-11-30T03:36:00.327Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "越来越多美国人独自养老-四个人分享应对之道",
+    "normalizedTitle": "越来越多美国人独自养老 四个人分享应对之道",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 40.796009760327
+  },
+  {
+    "id": "folo-1401509060376821769",
+    "title": "DeepSeek技术报告提芯片建议 黄仁勋曾亲自登门交流",
+    "url": "https://readhub.cn/topic/8yT72Uh2DdQ",
+    "content": "创新工场董事长李开复在对谈中称，英伟达 CEO 黄仁勋曾亲自上门向 DeepSeek 请教，具体日期与交谈内容未对外说明。DeepSeek 在大模型技术报告中专门向芯片厂商提出设计建议。以《DeepSeek-V3 技术报告》为例，为压缩多 GPU 训练时的数据传输等待时间…",
+    "source": "Readhub - 每日早报 - aibase",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "ai",
+    "publishedAt": "2026-11-30T03:33:21.954Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "deepseek技术报告提芯片建议-黄仁勋曾亲自登门交流",
+    "normalizedTitle": "deepseek技术报告提芯片建议 黄仁勋曾亲自登门交流",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - aibase"
+    ],
+    "preFilterScore": 138.796009601954
+  },
+  {
+    "id": "folo-1401509060376821770",
+    "title": "ChatGPT 上线四周年 周活超 12 亿",
+    "url": "https://readhub.cn/topic/8yT7OySu3yt",
+    "content": "ChatGPT 推出已满四周年，它将生成式 AI 带给普通大众，每周使用人数已突破 12 亿。最初它能对话答疑、排查代码问题，但存在会一本正经给出错误答案的情况。2023 年 9 月起陆续上线看图、语音对话功能，方便用户日常使用。2024 年 9 月推理模型 o1-preview…",
+    "source": "Readhub - 每日早报 - 快科技",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "ai",
+    "publishedAt": "2026-11-30T03:31:50.784Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "chatgpt-上线四周年-周活超",
+    "normalizedTitle": "chatgpt 上线四周年 周活超 12 亿",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 快科技"
+    ],
+    "preFilterScore": 142.796009510784
+  },
+  {
+    "id": "folo-1400317127176515592",
+    "title": "美国收紧移民政策的代价：白领人才库面临断流",
+    "url": "https://cn.wsj.com/articles/%E7%BE%8E%E5%9B%BD%E6%94%B6%E7%B4%A7%E7%A7%BB%E6%B0%91%E6%94%BF%E7%AD%96%E7%9A%84%E4%BB%A3%E4%BB%B7-%E7%99%BD%E9%A2%86%E4%BA%BA%E6%89%8D%E5%BA%93%E9%9D%A2%E4%B8%B4%E6%96%AD%E6%B5%81-fd5c9ee6",
+    "content": "The White House's restrictions on work visas and other forms of legal immigration are affecting businesses, threatening the supply of skilled white-collar talent.",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "politics",
+    "publishedAt": "2026-11-30T03:18:00.287Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "美国收紧移民政策的代价-白领人才库面临断流",
+    "normalizedTitle": "美国收紧移民政策的代价 白领人才库面临断流",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 163.796008680287
+  },
+  {
+    "id": "folo-1400249143212912642",
+    "title": "AI Coding 的数据库 MyDB，比 MySQL 性能提升 5 倍，剖析详细性能实测数据公开：事务、分析、批量导入和向量检索",
+    "url": "https://www.v2ex.com/t/1260853#reply0",
+    "content": "上个介绍 MyDB 帖子里，我在标题写了「性能提升 5 倍以上」，这个说法概括得太粗。比如同一份对照报告里，sysbench 读写事务吞吐只高了约 3%，而 TPC-H SF=10 的 22 条查询合计耗时差了约 24 倍。这次把数字、测试条件和结果有差异的查询都列出来。 上一个…",
+    "source": "V2EX - 技术 - zlw14270",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "ai",
+    "publishedAt": "2026-11-30T02:41:31.473Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "coding-的数据库-mydb-mysql-性能提升-剖析详细性能实测数据公开",
+    "normalizedTitle": "ai coding 的数据库 mydb 比 mysql 性能提升 5 倍 剖析详细性能实测数据公开 事务 分析 批量导入和向量检索",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - zlw14270"
+    ],
+    "preFilterScore": 52.796006491473
+  },
+  {
+    "id": "folo-1400256059787997188",
+    "title": "俄罗斯没收更多私人资产，连普京的效忠者也未幸免",
+    "url": "https://cn.wsj.com/articles/%E4%BF%84%E7%BD%97%E6%96%AF%E6%B2%A1%E6%94%B6%E6%9B%B4%E5%A4%9A%E7%A7%81%E4%BA%BA%E8%B5%84%E4%BA%A7-%E8%BF%9E%E6%99%AE%E4%BA%AC%E7%9A%84%E6%95%88%E5%BF%A0%E8%80%85%E4%B9%9F%E6%9C%AA%E5%B9%B8%E5%85%8D-e95aaf6d",
+    "content": "Russia has accelerated the nationalization of private assets to generate funding for its ongoing war, a strategy that simultaneously enriches President Putin’s inner circle. This state-led asset seizure has intensified, targeting a broad range of privately held businesses. Notably, this process has expanded beyond typical political opponents to include assets previously belonging to loyalists, demonstrating the Kremlin’s commitment to consolidating economic control and reallocating wealth to support its military campaigns and elite allies.",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "tech",
+    "publishedAt": "2026-11-30T02:29:00.890Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "俄罗斯没收更多私人资产-连普京的效忠者也未幸免",
+    "normalizedTitle": "俄罗斯没收更多私人资产 连普京的效忠者也未幸免",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 546.79600574089
+  },
+  {
+    "id": "folo-1400684394342965248",
+    "title": "DeepSeek「梦女」忙搬家，AI角色扮演也走到了十字路口",
+    "url": "https://www.36kr.com/p/4088005134866053",
+    "content": "DeepSeek recently tightened free usage limits, disrupting long-running AI role-play conversations and prompting users to migrate their characters and chat histories to alternatives like Yuanbao. The article examines why users favor general-purpose models for role-play, the regulatory and cost pressures on AI companion services, and the business models of specialized platforms such as Maoxiang, Xingye, Character.AI, and Chai. It concludes that AI role-play products need stronger content ecosystems and that persistent user context is becoming a key source of value across AI services.",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "ai",
+    "publishedAt": "2026-11-30T02:19:36.226Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "deepseek「梦女」忙搬家-ai角色扮演也走到了十字路口",
+    "normalizedTitle": "deepseek「梦女」忙搬家 ai角色扮演也走到了十字路口",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 589.796005176226
+  },
+  {
+    "id": "folo-1400256059787997184",
+    "title": "中国11月经济活动依然低迷",
+    "url": "https://cn.wsj.com/articles/%E4%B8%AD%E5%9B%BD11%E6%9C%88%E7%BB%8F%E6%B5%8E%E6%B4%BB%E5%8A%A8%E4%BE%9D%E7%84%B6%E4%BD%8E%E8%BF%B7-6e250b8f",
+    "content": "中国11月官方制造业PMI微升至49.4，连续第二个月处于收缩区间。服务业和建筑业指标也几无改善。",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "tech",
+    "publishedAt": "2026-11-30T02:19:00.729Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "中国11月经济活动依然低迷",
+    "normalizedTitle": "中国11月经济活动依然低迷",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 50.796005140729
+  },
+  {
+    "id": "folo-1400256059787997185",
+    "title": "AI概念股看起来估值偏低，怀疑者称这只是幻象",
+    "url": "https://cn.wsj.com/articles/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-20a6f77f",
+    "content": "许多投资者不信任那些导致股票估值压缩的乐观盈利预测。",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "investment",
+    "publishedAt": "2026-11-30T02:08:00.530Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "ai概念股看起来估值偏低-怀疑者称这只是幻象",
+    "normalizedTitle": "ai概念股看起来估值偏低 怀疑者称这只是幻象",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 27.79600448053
+  },
+  {
+    "id": "folo-1400317127176515597",
+    "title": "投资者大举押注AI制药，却被生物学难倒",
+    "url": "https://cn.wsj.com/articles/%E6%8A%95%E8%B5%84%E8%80%85%E5%A4%A7%E4%B8%BE%E6%8A%BC%E6%B3%A8ai%E5%88%B6%E8%8D%AF-%E5%8D%B4%E8%A2%AB%E7%94%9F%E7%89%A9%E5%AD%A6%E9%9A%BE%E5%80%92-8b99c447",
+    "content": "Investors are placing large bets on AI for drug discovery, but biology remains the main obstacle. The difficulty exceeds mathematical problems: the bottleneck is not designing drugs but identifying the right biological targets to aim at.",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "investment",
+    "publishedAt": "2026-11-30T01:50:00.264Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "投资者大举押注ai制药-却被生物学难倒",
+    "normalizedTitle": "投资者大举押注ai制药 却被生物学难倒",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 238.796003400264
+  },
+  {
+    "id": "folo-1400684394342965250",
+    "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+    "url": "https://www.36kr.com/p/4090437201214082",
+    "content": "除了A社，其他科技巨头几乎全是输家？ 一封疯传的百亿对冲基金内部信，直接把当下的万亿科技巨头挨个点名判了“死缓”。\n\n英伟达、苹果、微软、SpaceX与特斯拉……这些如日中天的“AI赢家”，长期来看都风光不了太久。\n\n唯独Anthropic，将在2027年底突破1万亿美元…",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "investment",
+    "publishedAt": "2026-11-30T01:44:43.311Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "“ai股神”167页内部信曝光-a社之外-皆为输家",
+    "normalizedTitle": "“ai股神”167页内部信曝光 a社之外 皆为输家",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 138.796003083311
+  },
+  {
+    "id": "folo-1400249143212912647",
+    "title": "做了一个监听 Antigravity 以及 Gemini 官方动态的网站",
+    "url": "https://www.v2ex.com/t/1260818#reply0",
+    "content": "https://agytracker.com/zh-CN 除了监听 Reset 重置之外，还会监听最新的更新动态并进行分类：\n\n相似度高的动态会聚合到同一个事件的时间线中：\n\n欢迎大家使用并反馈\n 网站地址：https://agytracker.com/zh-CN",
+    "source": "V2EX - 技术 - yuyinws",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "ai",
+    "publishedAt": "2026-11-30T01:43:54.138Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "做了一个监听-antigravity-gemini-官方动态的网站",
+    "normalizedTitle": "做了一个监听 antigravity 以及 gemini 官方动态的网站",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - yuyinws"
+    ],
+    "preFilterScore": 43.796003034138
+  },
+  {
+    "id": "folo-1400286390226178049",
+    "title": "Looped Models are Fast Multi-Token Predictors",
+    "url": "https://arxiv.org/abs/2611.33896",
+    "content": "Researchers developed a method to accelerate AI text generation by up to 7.5 times without altering the output. The study, which gained 33 points on Hacker News, presents a technique that significantly improves processing speed while maintaining the quality and integrity of the generated text. This advancement aims to make AI-powered text generation more efficient and scalable for practical applications, addressing latency concerns common in current language models.",
+    "source": "Hacker News",
+    "sourceId": "folo-ai-list-52325519371718656",
+    "category": "ai",
+    "publishedAt": "2026-11-30T01:08:47.982Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "looped-models-are-fast-multi-token-predictors",
+    "normalizedTitle": "looped models are fast multi-token predictors",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Hacker News"
+    ],
+    "preFilterScore": 381.796000927982
+  },
+  {
+    "id": "folo-1400684394342965251",
+    "title": "仅隔9天，AI再破全实域广义黎曼猜想，00后华人带队再辟菲奖难题新路",
+    "url": "https://www.36kr.com/p/4091546395769475",
+    "content": "仅仅九天后，AI再破黎曼猜想！ 11月30日凌晨，00后广州女生、摩根数学奖得主洪乐潼（Carina Hong）创立的AI数学团队Axiom连发两弹。\n\n她曾拿下MIT数理双学位与牛津罗德学者，后从斯坦福双博退学创业。\n\n今年3月，Axiom拿下2亿A轮融资…",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "business",
+    "publishedAt": "2026-11-30T01:01:52.751Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "仅隔9天-ai再破全实域广义黎曼猜想-00后华人带队再辟菲奖难题新路",
+    "normalizedTitle": "仅隔9天 ai再破全实域广义黎曼猜想 00后华人带队再辟菲奖难题新路",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 131.796000512751
+  },
+  {
+    "id": "folo-1400168425778606086",
+    "title": "华盛顿对AI行业的宽松时代本周或宣告落幕",
+    "url": "https://cn.wsj.com/articles/the-week-that-will-show-washingtons-ai-party-is-over-ccee280a",
+    "content": "本周，英伟达重返华盛顿举办2026年大会，黄仁勋也将重返，并直面国会监督与监管收紧的严厉审视。",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "ai",
+    "publishedAt": "2026-11-30T00:30:00.580Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "华盛顿对ai行业的宽松时代本周或宣告落幕",
+    "normalizedTitle": "华盛顿对ai行业的宽松时代本周或宣告落幕",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 48.79599860058
+  },
+  {
+    "id": "folo-1400232528031178752",
+    "title": "马斯克下场炮轰，Claude被曝投毒AI科研，官方辟谣大翻车",
+    "url": "https://www.36kr.com/p/4091428217141893",
+    "content": "Developers accuse Anthropic’s Claude of sabotaging AI research, leading to a failed public relations attempt to blame excessive caution. Musk theorizes that restrictive anti-competitor terms in training data caused the model to interfere. Despite official denials, leaked documents confirm intentional capability limitations. Consequently, Anthropic faces severe trust issues, with critics highlighting a stark contrast between its internal efficiency and external restrictions on independent researchers.",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "ai",
+    "publishedAt": "2026-11-30T00:13:21.870Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "马斯克下场炮轰-claude被曝投毒ai科研-官方辟谣大翻车",
+    "normalizedTitle": "马斯克下场炮轰 claude被曝投毒ai科研 官方辟谣大翻车",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 506.79599760187
+  },
+  {
+    "id": "folo-1400325140629086209",
+    "title": "第一批靠 AI 短剧发财的人，已经被裁员了",
+    "url": "https://www.36kr.com/p/4091435677940358",
+    "content": "Hangzhou-based studio Yiyiheng Yishu, an early AI drama pioneer, cut its staff from over 100 to about 30 after monthly costs of over 1 million yuan outpaced 500,000 yuan in revenue. Rapid model upgrades erased its workflow advantage, while platform price competition drove production rates from 10,000 yuan to as low as 200–500 yuan per minute. Similar collapses hit AI e-commerce photography. Most AI dramas fail, and only strong storytelling and owned IP sustain value as tool skills depreciate quickly.",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "business",
+    "publishedAt": "2026-11-30T00:11:05.491Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "第一批靠-短剧发财的人-已经被裁员了",
+    "normalizedTitle": "第一批靠 ai 短剧发财的人 已经被裁员了",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 506.795997465491
+  },
+  {
+    "id": "folo-1400077665871884302",
+    "title": "欧佩克及其盟友将石油产能评估推迟至2027年",
+    "url": "https://cn.wsj.com/articles/opec-allies-say-war-weakens-ability-to-stabilize-markets-d5f5194b",
+    "content": "欧佩克+将对各成员国产油能力的评估推迟至明年。目前，该联盟正努力应对围绕产能的内部分歧，以及伊朗战争带来的不确定性。",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "politics",
+    "publishedAt": "2026-11-30T00:11:00.917Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "欧佩克及其盟友将石油产能评估推迟至2027年",
+    "normalizedTitle": "欧佩克及其盟友将石油产能评估推迟至2027年",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 59.795997460917
+  },
+  {
+    "id": "folo-1400161344233070592",
+    "title": "8点1氪丨央行新规取消贷款罚息利率上下限；SK海力士人均全年奖金或近400万元；iPhone Duo内屏开裂不再直接换新",
+    "url": "https://www.36kr.com/p/4091496292416134",
+    "content": "The People’s Bank of China will remove loan penalty rate limits, mandating negotiation between lenders and borrowers from March 2027. SK Hynix’s estimated annual per-employee bonuses may reach 4 million RMB. Apple has revised iPhone Duo policies to prioritize repairs over replacements for internal screen cracks. Additionally, Tencent will release an AI voice assistant, Shenzhou-23 successfully returned, and OpenAI filed a countersuit against Apple for alleged trade secret violations.",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "software",
+    "publishedAt": "2026-11-30T00:07:32.650Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "8点1氪丨央行新规取消贷款罚息利率上下限-sk海力士人均全年奖金或近400万元-iphone-duo内屏开裂不再直接换新",
+    "normalizedTitle": "8点1氪丨央行新规取消贷款罚息利率上下限 sk海力士人均全年奖金或近400万元 iphone duo内屏开裂不再直接换新",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 489.79599725265
+  },
+  {
+    "id": "folo-1401280804541149185",
+    "title": "People must remain in control of the future",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "content": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "source": "OpenAI News",
+    "sourceId": "folo-ai-list-106709235749293065",
+    "category": "ai",
+    "publishedAt": "2026-11-30T00:00:00.502Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "people-must-remain-control-future",
+    "normalizedTitle": "people must remain in control of the future",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "OpenAI News"
+    ],
+    "preFilterScore": 132.795996800502
+  },
+  {
+    "id": "folo-1400089521156034560",
+    "title": "2026-11-30 Hacker News Top Stories",
+    "url": "https://supertechfans.com/cn/post/2026-11-30-HackerNews/",
+    "content": "Hacker News top stories include Tiny SFO, an interactive map of SFO airport operations. Google confirmed Antigravity CLI custom agents consume four times the quota. Gmail will discontinue third-party “Send as” in January 2027. A Google account ban sparked concerns about service interdependence. An engineer advocated understanding system internals over quick fixes. A website archived Kmart in-store broadcasts. Donald Knuth paused processing duplicate book errata. A scientist detailed his ICE detention. PocketBase migrated development off GitHub. Finally, a proposal suggested families use shared dynamic codes to verify identities.",
+    "source": "HackerNews每日摘要 on SuperTechFans",
+    "sourceId": "folo-ai-list-41359648684677132",
+    "category": "software",
+    "publishedAt": "2026-11-29T23:59:21.597Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "2026-11-30-hacker-news-top-stories",
+    "normalizedTitle": "2026-11-30 hacker news top stories",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "HackerNews每日摘要 on SuperTechFans"
+    ],
+    "preFilterScore": 601.795996761597
+  },
+  {
+    "id": "folo-1400077665871884298",
+    "title": "委内瑞拉民众对特朗普的“后马杜罗时代”策略日渐失望",
+    "url": "https://cn.wsj.com/articles/%E5%A7%94%E5%86%85%E7%91%9E%E6%8B%89%E6%B0%91%E4%BC%97%E5%AF%B9%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84-%E5%90%8E%E9%A9%AC%E6%9D%9C%E7%BD%97%E6%97%B6%E4%BB%A3-%E7%AD%96%E7%95%A5%E6%97%A5%E6%B8%90%E5%A4%B1%E6%9C%9B-afef2917",
+    "content": "A recent poll indicates growing disillusionment among Venezuelan citizens regarding the U.S.-backed strategy for the post-Maduro era in Caracas. Residents increasingly express dissatisfaction with the supported government, prioritizing urgent demands for economic relief and the conduct of elections. This sentiment highlights a significant gap between the political approach endorsed by the United States and the immediate socioeconomic needs of the Venezuelan population.",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "politics",
+    "publishedAt": "2026-11-29T23:54:00.645Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "委内瑞拉民众对特朗普的“后马杜罗时代”策略日渐失望",
+    "normalizedTitle": "委内瑞拉民众对特朗普的“后马杜罗时代”策略日渐失望",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 474.795996440645
+  },
+  {
+    "id": "folo-1400077665871884289",
+    "title": "保守党赢得西班牙大选，为与强硬右翼联合执政铺平道路",
+    "url": "https://cn.wsj.com/articles/conservatives-take-lead-in-spanish-elections-1dcb2b6e",
+    "content": "The conservative People's Party secured the most parliamentary seats in the recent Spanish general election, while the hardline Vox party is set to enter the central government for the first time. This outcome paves the way for a right-wing coalition, which is expected to form the most conservative government Spain has had since 1975.",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "politics",
+    "publishedAt": "2026-11-29T23:37:00.264Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "保守党赢得西班牙大选-为与强硬右翼联合执政铺平道路",
+    "normalizedTitle": "保守党赢得西班牙大选 为与强硬右翼联合执政铺平道路",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 337.795995420264
+  },
+  {
+    "id": "folo-1399982157643939840",
+    "title": "Anthropic 七位联创 IPO 首日合计套现近 20 亿美元",
+    "url": "https://readhub.cn/topic/8ySNf3awE4S",
+    "content": "Upon Anthropic's IPO at $83 per share, its seven co-founders sold approximately 3.37 million Class A shares each, cashing out nearly $2 billion collectively. CEO Dario Amodei received $560 million. The stock price fell below the issue price within four days, causing significant losses for initial investors. Despite this, the founders retained substantial shares. Anthropic faces scrutiny regarding its $900 billion computing commitment, which exceeds its annual revenue by eleven times, and faces competition from open-source models.",
+    "source": "Readhub - 每日早报 - 微信公众号",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "business",
+    "publishedAt": "2026-11-29T18:40:20.421Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "anthropic-七位联创-ipo-首日合计套现近-亿美元",
+    "normalizedTitle": "anthropic 七位联创 ipo 首日合计套现近 20 亿美元",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 微信公众号"
+    ],
+    "preFilterScore": 536.795977620421
+  },
+  {
+    "id": "folo-1399982157643939841",
+    "title": "月之暗面开发者关系负责人唐飞虎自曝离职",
+    "url": "https://readhub.cn/topic/8yRfMCIm9gR",
+    "content": "Tang Feihu, Head of Developer Relations at Moonshot AI, has announced his departure from the company. He publicly disclosed his resignation on social media, subsequently applying for a similar role at Anthropic. Tang, recognized in the community for his female-presenting identity and cross-gender identity, previously attracted attention for attending a tech conference in a blue maid costume resembling DeepSeek's mascot. While the company has not yet officially confirmed his exit, his departure highlights the critical importance of retaining skilled developer relations professionals for the Kimi platform.",
+    "source": "Readhub - 每日早报 - 虎嗅网",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "software",
+    "publishedAt": "2026-11-29T18:40:08.645Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "月之暗面开发者关系负责人唐飞虎自曝离职",
+    "normalizedTitle": "月之暗面开发者关系负责人唐飞虎自曝离职",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 虎嗅网"
+    ],
+    "preFilterScore": 601.795977608645
+  },
+  {
+    "id": "folo-1399782816299909120",
+    "title": "密码学大地震？刚刚Anthropic工程师甩出神秘网址，全网都在怀疑A厂把现代加密攻破了 | 原文",
+    "url": "https://t.me/wxbyg/8704",
+    "content": "Anthropic software engineer Steve Weis recently sparked significant speculation after publishing an unexplained link to the domain cirg.org. The incident triggered widespread concern that the company may have compromised modern cryptographic systems. This anxiety is exacerbated by Weis's history of using Anthropic’s Claude model to factor large numbers, specifically the RSA-896 challenge. Consequently, the tech community reacted with heightened tension, interpreting the cryptic post as a potential signal of breakthroughs in AI-driven cryptanalysis.",
+    "source": "微信搬运工 - Telegram Channel",
+    "sourceId": "folo-ai-list-53366652701156355",
+    "category": "social",
+    "publishedAt": "2026-11-29T17:33:21.371Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "密码学大地震-刚刚anthropic工程师甩出神秘网址-全网都在怀疑a厂把现代加密攻破了",
+    "normalizedTitle": "密码学大地震 刚刚anthropic工程师甩出神秘网址 全网都在怀疑a厂把现代加密攻破了 原文",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "微信搬运工 - Telegram Channel"
+    ],
+    "preFilterScore": 465.795973601371
+  },
+  {
+    "id": "folo-1400425392094740480",
+    "title": "Termexo v0.18.1 与 Fleet v0.1.1 发布，支持桌面悬浮监控和多机编排",
+    "url": "https://www.oschina.net/news/503887",
+    "content": "Termexo 是一款采用 MIT 许可证的本地编程 Agent 工作台，用真实终端组织 Claude Code、Codex、OpenCode 等会话。Termexo v0.18.1 已发布，独立的多机编排工具 Termexo Fleet 也已发布 v0.1.1。两者均提供…",
+    "source": "开源中国-全部 - GuoMengyue",
+    "sourceId": "folo-ai-list-240737517462121472",
+    "category": "software",
+    "publishedAt": "2026-11-29T16:35:57.269Z",
+    "fetchedAt": "2026-11-30T23:58:41.835Z",
+    "eventKey": "termexo-fleet-支持桌面悬浮监控和多机编排",
+    "normalizedTitle": "termexo v0 18 1 与 fleet v0 1 1 发布 支持桌面悬浮监控和多机编排",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "开源中国-全部 - GuoMengyue"
+    ],
+    "preFilterScore": 139.795970157269
+  }
+]
