@@ -1,0 +1,2225 @@
+[
+  {
+    "id": "folo-1402641474339639296",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "content": "GitHub Copilot code review uses multiple independent AI reviewers to catch more bugs while managing cost, latency, and false positives. Running several smaller models in parallel increases the probability of finding critical issues more reliably than using a single powerful model. Combining different model families further reduces blind spots, since each model has unique strengths. Findings are merged into one cohesive review using voting or agentic aggregation to remove duplicates and false positives. This approach powers three tiers: Lite for frequent iteration, Balanced for mid-stage reviews, and Max for high-stakes pull requests requiring maximum coverage.",
+    "source": "The GitHub Blog - Alejandro Carderera de Diego",
+    "sourceId": "folo-ai-list-41440449356332035",
+    "category": "software",
+    "publishedAt": "2026-11-30T17:30:00.771Z",
+    "fetchedAt": "2026-12-02T00:03:27.863Z",
+    "eventKey": "more-agents-fewer-blind-spots-inside",
+    "normalizedTitle": "more agents fewer blind spots inside github copilot code review",
+    "duplicateCount": 2,
+    "sourceCount": 1,
+    "representativeSources": [
+      "The GitHub Blog - Alejandro Carderera de Diego"
+    ],
+    "preFilterScore": 601.796059800771
+  },
+  {
+    "id": "folo-1401039347402051584",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "content": "GitHub's private vulnerability reporting (PVR) has grown sharply: 85,520 reports were submitted from January to August 2026, 8.4 times all of 2025, and 1.9 million repositories have enabled PVR. Maintainers completed record triage, but intake grew faster, raising untriaged reports from 28.5% to 37.6%. Published advisories show high metadata completeness. The report concludes that better notifications, prioritization, and maintainer workflows are needed to handle the growing volume.",
+    "source": "The GitHub Blog - Jonathan Evans",
+    "sourceId": "folo-ai-list-41440449356332035",
+    "category": "software",
+    "publishedAt": "2026-11-30T16:00:00.394Z",
+    "fetchedAt": "2026-12-02T00:03:32.295Z",
+    "eventKey": "private-vulnerability-reporting-reshaping-open-source",
+    "normalizedTitle": "private vulnerability reporting is reshaping open source security on github",
+    "duplicateCount": 2,
+    "sourceCount": 1,
+    "representativeSources": [
+      "The GitHub Blog - Jonathan Evans"
+    ],
+    "preFilterScore": 487.796054400394
+  },
+  {
+    "id": "folo-1402563282732072994",
+    "title": "安迪·伯纳姆能从西班牙大选中学到什么",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/what-andy-burnham-can-learn-from-spain-s-elections",
+    "content": "What Andy Burnham Can Learn From Spain's Elections (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "politics",
+    "publishedAt": "2026-12-01T15:59:39.551Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "安迪·伯纳姆能从西班牙大选中学到什么",
+    "normalizedTitle": "安迪·伯纳姆能从西班牙大选中学到什么",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 77.796140779551
+  },
+  {
+    "id": "folo-1402563282732072995",
+    "title": "英国国债供应量降至四年来最低，或将提振英国国债",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/uk-gilts-set-for-boost-as-bond-supply-falls-most-in-four-years",
+    "content": "UK Gilts Set for Boost as Bond Supply Falls Most in Four Years (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-01T15:59:39.543Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "英国国债供应量降至四年来最低-或将提振英国国债",
+    "normalizedTitle": "英国国债供应量降至四年来最低 或将提振英国国债",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 89.796140779543
+  },
+  {
+    "id": "folo-1402563282732072996",
+    "title": "市场动荡令前景蒙阴，Petrobras考虑罕见的预算审查",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/petrobras-eyes-rare-budget-review-as-turbulence-clouds-outlook",
+    "content": "Petrobras Eyes Rare Budget Review as Turbulence Clouds Outlook (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-01T15:59:39.536Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "市场动荡令前景蒙阴-petrobras考虑罕见的预算审查",
+    "normalizedTitle": "市场动荡令前景蒙阴 petrobras考虑罕见的预算审查",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 89.796140779536
+  },
+  {
+    "id": "folo-1402468646348931072",
+    "title": "巴西警方调查前经济部长Guedes涉及的加密货币案件",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/brazil-police-probe-former-economy-minister-guedes-in-crypto-case-folha-says",
+    "content": "Brazil Police Probe Former Economy Minister Guedes in Crypto Case (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "investment",
+    "publishedAt": "2026-12-01T15:43:39.576Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "巴西警方调查前经济部长guedes涉及的加密货币案件",
+    "normalizedTitle": "巴西警方调查前经济部长guedes涉及的加密货币案件",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 92.796139819576
+  },
+  {
+    "id": "folo-1402468646348931073",
+    "title": "Apollo的Slok称，美联储若在12月加息，可能犯下“重大错误”",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/apollo-s-slok-says-fed-risks-big-mistake-with-december-hike",
+    "content": "Apollo's Slok Says Fed Risks 'Big Mistake' With a December Hike (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "investment",
+    "publishedAt": "2026-12-01T15:43:39.572Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "apollo的slok称-美联储若在12月加息-可能犯下“重大错误”",
+    "normalizedTitle": "apollo的slok称 美联储若在12月加息 可能犯下“重大错误”",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 90.796139819572
+  },
+  {
+    "id": "folo-1402468646348931074",
+    "title": "投资者竞相争夺委内瑞拉最大镍矿床，该矿床位于加拉加斯附近",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/investors-compete-for-venezuela-s-largest-nickel-deposit-near-caracas",
+    "content": "Investors Compete for Venezuela's Largest Nickel Deposit Near Caracas (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "investment",
+    "publishedAt": "2026-12-01T15:43:39.569Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "投资者竞相争夺委内瑞拉最大镍矿床-该矿床位于加拉加斯附近",
+    "normalizedTitle": "投资者竞相争夺委内瑞拉最大镍矿床 该矿床位于加拉加斯附近",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 96.796139819569
+  },
+  {
+    "id": "folo-1402468646348931075",
+    "title": "FedEx购买16架波音货机，以替换老旧的MD-11机队",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/fedex-to-buy-16-boeing-cargo-jets-to-replace-aging-md-11-fleet",
+    "content": "FedEx Buys 16 Boeing Cargo Jets to Replace Aging MD-11 Fleet (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-01T15:43:39.566Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "fedex购买16架波音货机-以替换老旧的md-11机队",
+    "normalizedTitle": "fedex购买16架波音货机 以替换老旧的md-11机队",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 87.796139819566
+  },
+  {
+    "id": "folo-1402468646348931079",
+    "title": "加州起诉伯克希尔，指其涉嫌哄抬天然气价格",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/california-sues-berkshire-over-alleged-gas-manipulation-scheme",
+    "content": "California Sues Berkshire Over Alleged Gas Price Gouging (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-01T15:27:40.096Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "加州起诉伯克希尔-指其涉嫌哄抬天然气价格",
+    "normalizedTitle": "加州起诉伯克希尔 指其涉嫌哄抬天然气价格",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 83.796138860096
+  },
+  {
+    "id": "folo-1402468646348931080",
+    "title": "新订单回升，美国工厂活动保持强劲",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-factory-activity-holds-strong-on-pickup-in-new-orders-hiring",
+    "content": "US Factory Activity Holds Strong on Pickup in New Orders (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-01T15:27:40.093Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "新订单回升-美国工厂活动保持强劲",
+    "normalizedTitle": "新订单回升 美国工厂活动保持强劲",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 83.796138860093
+  },
+  {
+    "id": "folo-1402468646348931081",
+    "title": "美国职位空缺升至2024年以来最高水平，裁员人数下降",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-job-openings-rise-to-highest-in-more-than-two-years",
+    "content": "US Job Openings Rise to Highest Since 2024, Layoffs Drop (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-01T15:11:40.938Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "美国职位空缺升至2024年以来最高水平-裁员人数下降",
+    "normalizedTitle": "美国职位空缺升至2024年以来最高水平 裁员人数下降",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 83.796137900938
+  },
+  {
+    "id": "folo-1402468646348931082",
+    "title": "洛杉矶最强降雨尚未来临，恐发生泥石流",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/la-storm-packing-a-month-s-worth-of-rain-threatens-deadly-floods",
+    "content": "Los Angeles' Heaviest Rain Yet to Come With Mudslides Feared (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-01T15:11:40.928Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "洛杉矶最强降雨尚未来临-恐发生泥石流",
+    "normalizedTitle": "洛杉矶最强降雨尚未来临 恐发生泥石流",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 87.796137900928
+  },
+  {
+    "id": "folo-1402468646348931083",
+    "title": "随着市场加大对美联储加息的押注，美国10年期国债收益率突破5%",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
+    "content": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "investment",
+    "publishedAt": "2026-12-01T15:11:40.924Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "随着市场加大对美联储加息的押注-美国10年期国债收益率突破5",
+    "normalizedTitle": "随着市场加大对美联储加息的押注 美国10年期国债收益率突破5",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 85.796137900924
+  },
+  {
+    "id": "folo-1402468646348931084",
+    "title": "摩根大通的 Michele 认为，美联储加息前市场已处于“最佳状态”",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/jpmorgan-s-michele-sees-good-as-it-gets-market-before-fed-hike",
+    "content": "JPMorgan's Michele Sees 'Good-as-It-Gets' Market Before Fed Hike (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "investment",
+    "publishedAt": "2026-12-01T15:11:40.921Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "摩根大通的-michele-美联储加息前市场已处于“最佳状态”",
+    "normalizedTitle": "摩根大通的 michele 认为 美联储加息前市场已处于“最佳状态”",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 91.796137900921
+  },
+  {
+    "id": "folo-1402468646348931085",
+    "title": "欧佩克紧张局势持续之际，伊拉克寻求石油巨头增产",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/iraq-signals-to-oil-majors-it-wants-output-boost-amid-opec-spat",
+    "content": "Iraq Seeks Oil Majors' Output Boost as OPEC Tensions Linger (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-01T15:11:40.917Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "欧佩克紧张局势持续之际-伊拉克寻求石油巨头增产",
+    "normalizedTitle": "欧佩克紧张局势持续之际 伊拉克寻求石油巨头增产",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 86.796137900917
+  },
+  {
+    "id": "folo-1402468646348931088",
+    "title": "律所 Macfarlanes 表示，曼城丑闻后投资者需要确定性",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/investors-need-certainty-after-man-city-scandal-says-law-firm-macfarlanes",
+    "content": "Investors Need Certainty After Man City Scandal, Says Law Firm Macfarlanes (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "investment",
+    "publishedAt": "2026-12-01T14:55:43.738Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "macfarlanes-曼城丑闻后投资者需要确定性",
+    "normalizedTitle": "律所 macfarlanes 表示 曼城丑闻后投资者需要确定性",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 101.796136943738
+  },
+  {
+    "id": "folo-1402468646365708288",
+    "title": "中国驳斥美国商业风险警告，称限制措施损害企业",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-rejects-us-business-risk-warning-says-curbs-hurt-firms",
+    "content": "China Rejects US Business-Risk Warning, Says Curbs Hurt Firms (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-01T14:55:43.731Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "中国驳斥美国商业风险警告-称限制措施损害企业",
+    "normalizedTitle": "中国驳斥美国商业风险警告 称限制措施损害企业",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 88.796136943731
+  },
+  {
+    "id": "folo-1402468646365708289",
+    "title": "美国疫情中，螺旋蝇蛆病例11月增至三倍，创最严重月份",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/screwworm-cases-tripled-in-november-in-us-outbreak-s-worst-month",
+    "content": "Screwworm Cases Tripled in November in US Outbreak's Worst Month (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-01T14:55:43.728Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "美国疫情中-螺旋蝇蛆病例11月增至三倍-创最严重月份",
+    "normalizedTitle": "美国疫情中 螺旋蝇蛆病例11月增至三倍 创最严重月份",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 91.796136943728
+  },
+  {
+    "id": "folo-1402468646365708290",
+    "title": "新加坡航空承诺向印度航空投资12.1亿新元",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/singapore-airlines-provides-s-1-21-billion-funding-to-air-india",
+    "content": "Singapore Airlines Pledges S1.21 Billion for Air India (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "investment",
+    "publishedAt": "2026-12-01T14:55:43.725Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "新加坡航空承诺向印度航空投资12-1亿新元",
+    "normalizedTitle": "新加坡航空承诺向印度航空投资12 1亿新元",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 81.796136943725
+  },
+  {
+    "id": "folo-1402468646365708292",
+    "title": "存储芯片遭抛售，为投资者提供买入市场领涨股的机会",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/memory-selloff-gives-investors-a-shot-at-market-s-high-flyers",
+    "content": "Memory Selloff Gives Investors a Shot at Market's High Flyers (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "investment",
+    "publishedAt": "2026-12-01T14:55:43.704Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "存储芯片遭抛售-为投资者提供买入市场领涨股的机会",
+    "normalizedTitle": "存储芯片遭抛售 为投资者提供买入市场领涨股的机会",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 88.796136943704
+  },
+  {
+    "id": "folo-1402466034840952832",
+    "title": "法国极左翼与绿党达成协议",
+    "url": "https://www.ft.com/content/ad1c11e7-11c2-4f8b-a738-16e5da53d1c5?syn-25a6b1a6=1",
+    "content": "French far left strikes deal with Greens (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "tech",
+    "publishedAt": "2026-12-01T14:55:42.845Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "法国极左翼与绿党达成协议",
+    "normalizedTitle": "法国极左翼与绿党达成协议",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 60.796136942845
+  },
+  {
+    "id": "folo-1402466034840952833",
+    "title": "西班牙下一任首相誓言告别桑切斯的“黑暗岁月”",
+    "url": "https://www.ft.com/content/6a749eb1-3abe-4aeb-91ea-098fa0120eae?syn-25a6b1a6=1",
+    "content": "Spain’s next PM vows to leave behind ‘dark years’ of Sánchez (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "tech",
+    "publishedAt": "2026-12-01T14:55:42.765Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "西班牙下一任首相誓言告别桑切斯的“黑暗岁月”",
+    "normalizedTitle": "西班牙下一任首相誓言告别桑切斯的“黑暗岁月”",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 80.796136942765
+  },
+  {
+    "id": "folo-1402466034840952834",
+    "title": "在达成联盟协议后，艾森科特更接近组建政府",
+    "url": "https://www.ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c?syn-25a6b1a6=1",
+    "content": "Eisenkot moves closer to forming government after coalition deals (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "tech",
+    "publishedAt": "2026-12-01T14:55:42.722Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "在达成联盟协议后-艾森科特更接近组建政府",
+    "normalizedTitle": "在达成联盟协议后 艾森科特更接近组建政府",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 85.796136942722
+  },
+  {
+    "id": "folo-1402466034840952835",
+    "title": "俄罗斯寡头前妻“前来索要财产”，律师称这是英国规模最大的离婚纠纷",
+    "url": "https://www.ft.com/content/1a9133b5-39e4-44fc-a45a-6c6992003e66?syn-25a6b1a6=1",
+    "content": "Ex-wife of Russian oligarch ‘came to claim’, says lawyer in Britain’s biggest divorce battle (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "tech",
+    "publishedAt": "2026-12-01T14:55:42.687Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "俄罗斯寡头前妻“前来索要财产”-律师称这是英国规模最大的离婚纠纷",
+    "normalizedTitle": "俄罗斯寡头前妻“前来索要财产” 律师称这是英国规模最大的离婚纠纷",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 112.796136942687
+  },
+  {
+    "id": "folo-1402468646365708294",
+    "title": "特朗普的移民政策或将使美国人口首次减少",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/politica-migratoria-de-trump-reduciria-poblacion-de-ee-uu-por-primera-vez-mx4sjmip",
+    "content": "Política migratoria de Trump reduciría población de EE.UU. por primera vez (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "politics",
+    "publishedAt": "2026-12-01T14:39:48.891Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "特朗普的移民政策或将使美国人口首次减少",
+    "normalizedTitle": "特朗普的移民政策或将使美国人口首次减少",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 101.796135988891
+  },
+  {
+    "id": "folo-1402468646365708295",
+    "title": "RevMed、Tubulis取得成功后，Nextech将推出新基金",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/nextech-to-launch-new-fund-after-revmed-tubulis-successes",
+    "content": "Nextech to Launch New Fund After RevMed, Tubulis Successes (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "investment",
+    "publishedAt": "2026-12-01T14:39:48.888Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "revmed-tubulis取得成功后-nextech将推出新基金",
+    "normalizedTitle": "revmed tubulis取得成功后 nextech将推出新基金",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 85.796135988888
+  },
+  {
+    "id": "folo-1402468646365708297",
+    "title": "欧洲进一步接近关闭与俄罗斯的边境",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/europe-moves-closer-to-shutting-its-border-with-russia",
+    "content": "Europe Moves Closer to Shutting Its Border With Russia (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-01T14:39:48.854Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "欧洲进一步接近关闭与俄罗斯的边境",
+    "normalizedTitle": "欧洲进一步接近关闭与俄罗斯的边境",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 81.796135988854
+  },
+  {
+    "id": "folo-1402468646365708298",
+    "title": "Nvidia首席执行官黄仁勋谈与Alice Huang的关系：阅读他的声明",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-ceo-jensen-huang-addresses-alice-huang-relationship-read-his-statement",
+    "content": "Nvidia CEO Jensen Huang Addresses Alice Huang Relationship: Read His Statement (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-01T14:23:45.897Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "nvidia首席执行官黄仁勋谈与alice-huang的关系-阅读他的声明",
+    "normalizedTitle": "nvidia首席执行官黄仁勋谈与alice huang的关系 阅读他的声明",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 105.796135025897
+  },
+  {
+    "id": "folo-1402466034840952836",
+    "title": "联合国发现以色列在黎巴嫩犯下战争罪的证据",
+    "url": "https://www.ft.com/content/06e46ca3-3c4e-401a-9cf4-45ff7f5fa4ee?syn-25a6b1a6=1",
+    "content": "UN finds evidence of Israeli war crimes in Lebanon (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "politics",
+    "publishedAt": "2026-12-01T14:23:45.743Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "联合国发现以色列在黎巴嫩犯下战争罪的证据",
+    "normalizedTitle": "联合国发现以色列在黎巴嫩犯下战争罪的证据",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 70.796135025743
+  },
+  {
+    "id": "folo-1402466034840952841",
+    "title": "在巴德诺克的盟友落选后，保守党暂停候选人遴选",
+    "url": "https://www.ft.com/content/b1f7ccc4-745a-497a-95c9-3481d7b9cdae?syn-25a6b1a6=1",
+    "content": "Tories pause candidate selection after Badenoch’s allies lose out (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "politics",
+    "publishedAt": "2026-12-01T14:23:45.432Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "在巴德诺克的盟友落选后-保守党暂停候选人遴选",
+    "normalizedTitle": "在巴德诺克的盟友落选后 保守党暂停候选人遴选",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 85.796135025432
+  },
+  {
+    "id": "folo-1402393047290884105",
+    "title": "AI 工具调价汇总（11-17 ~ 12-01）：Gemini 4 API 翻倍、GPT-6.2 Astra 降价",
+    "url": "https://www.v2ex.com/t/1261391#reply0",
+    "content": "AI tool pricing and quota changes from November 17 to December 1 include doubled Gemini 4 Argon and Carbon API token prices across all billing tiers, while OpenAI's new GPT-6.2 Astra undercuts GPT-6 Astra by 20 percent and adds cheaper batch and background task options. Claude Opus 4.8's fast mode was removed, GitHub Copilot code reviews will bill organizations by default from December 30, and new ChatGPT Business workspaces get doubled Work and Codex weekly quotas through December 31.",
+    "source": "V2EX - 技术 - nanguo",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "software",
+    "publishedAt": "2026-12-01T14:21:23.403Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "工具调价汇总-11-17-12-01-gemini-api-gpt-6",
+    "normalizedTitle": "ai 工具调价汇总 11-17 12-01 gemini 4 api 翻倍 gpt-6 2 astra 降价",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - nanguo"
+    ],
+    "preFilterScore": 401.796134883403
+  },
+  {
+    "id": "folo-1402379042811822081",
+    "title": "英国央行利率决策者称，再次加息尚未板上钉钉",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/another-rate-hike-is-not-a-done-deal-says-bank-of-england-rate-setter",
+    "content": "Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "investment",
+    "publishedAt": "2026-12-01T14:07:39.355Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "英国央行利率决策者称-再次加息尚未板上钉钉",
+    "normalizedTitle": "英国央行利率决策者称 再次加息尚未板上钉钉",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 97.796134059355
+  },
+  {
+    "id": "folo-1402379042811822083",
+    "title": "战争震荡地区后，以色列最大电信公司与沙特方面合作",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/israel-s-biggest-telco-works-with-saudis-after-wars-jar-region",
+    "content": "Israel's Biggest Telco Works With Saudis After Wars Jar Region (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "politics",
+    "publishedAt": "2026-12-01T14:07:39.348Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "战争震荡地区后-以色列最大电信公司与沙特方面合作",
+    "normalizedTitle": "战争震荡地区后 以色列最大电信公司与沙特方面合作",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 89.796134059348
+  },
+  {
+    "id": "folo-1402379042811822086",
+    "title": "预测引发疑虑之际，普京推动俄罗斯投资复苏",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/russia-struggles-for-a-wartime-route-to-putin-s-investment-goal",
+    "content": "Putin Pushes Russian Investment Revival as Forecasts Sow Doubt (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "investment",
+    "publishedAt": "2026-12-01T14:07:39.313Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "预测引发疑虑之际-普京推动俄罗斯投资复苏",
+    "normalizedTitle": "预测引发疑虑之际 普京推动俄罗斯投资复苏",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 89.796134059313
+  },
+  {
+    "id": "folo-1402379042811822091",
+    "title": "Dangote身家因大型炼油厂IPO飙升至683亿美元",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-s-fortune-soars-to-68-3-billion-on-giant-refinery-ipo",
+    "content": "Dangote's Fortune Soars to 68.3 Billion on Giant Refinery IPO (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "business",
+    "publishedAt": "2026-12-01T13:35:42.566Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "dangote身家因大型炼油厂ipo飙升至683亿美元",
+    "normalizedTitle": "dangote身家因大型炼油厂ipo飙升至683亿美元",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 88.796132142566
+  },
+  {
+    "id": "folo-1402379042811822093",
+    "title": "尼日利亚巨型IPO让非洲资本市场备受关注",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/mega-ipo-in-nigeria-puts-africa-s-capital-markets-in-focus",
+    "content": "Mega-IPO in Nigeria Puts Africa's Capital Markets in Focus (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "business",
+    "publishedAt": "2026-12-01T13:19:45.971Z",
+    "fetchedAt": "2026-12-02T00:02:58.917Z",
+    "eventKey": "尼日利亚巨型ipo让非洲资本市场备受关注",
+    "normalizedTitle": "尼日利亚巨型ipo让非洲资本市场备受关注",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 85.796131185971
+  },
+  {
+    "id": "folo-1402379042811822098",
+    "title": "吉姆·奥尼尔称，曼联降级可能导致估值下降",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/manchester-united-relegation-could-lower-valuation-jim-o-neill-says",
+    "content": "Manchester United Relegation Could Lower Valuation, Jim O'Neill Says (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "business",
+    "publishedAt": "2026-12-01T13:03:43.896Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "吉姆·奥尼尔称-曼联降级可能导致估值下降",
+    "normalizedTitle": "吉姆·奥尼尔称 曼联降级可能导致估值下降",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 95.796130223896
+  },
+  {
+    "id": "folo-1402379042811822100",
+    "title": "阿尔斯通拟全面改革工程与开发业务，以推动扭亏为盈",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/alstom-to-overhaul-engineering-development-in-turnaround-bid",
+    "content": "Alstom to Overhaul Engineering, Development in Turnaround Bid (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "software",
+    "publishedAt": "2026-12-01T13:03:43.889Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "阿尔斯通拟全面改革工程与开发业务-以推动扭亏为盈",
+    "normalizedTitle": "阿尔斯通拟全面改革工程与开发业务 以推动扭亏为盈",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 88.796130223889
+  },
+  {
+    "id": "folo-1402379042811822102",
+    "title": "风险偏好回升，美股延续科技股推动的涨势",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-futures-rally-as-nvidia-s-surge-ripples-across-the-ai-complex",
+    "content": "US Stocks Extend Tech-Driven Rally With Risk Appetite Revival (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "investment",
+    "publishedAt": "2026-12-01T13:03:43.882Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "风险偏好回升-美股延续科技股推动的涨势",
+    "normalizedTitle": "风险偏好回升 美股延续科技股推动的涨势",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 88.796130223882
+  },
+  {
+    "id": "folo-1402896583736983557",
+    "title": "DeepSeek 开源生产级升腾推理代码：国产算力换挡提速",
+    "url": "https://readhub.cn/topic/8yVYD6CHnrM",
+    "content": "DeepSeek 正式开源 DeepInfer 在华为升腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。基于已完成的优化，DeepInfer 在华为升腾平台上实现了全球第一梯队的低延迟和经济性，并在生产环境中承接了…",
+    "source": "Readhub - 每日早报 - 界面",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "software",
+    "publishedAt": "2026-12-01T12:55:21.756Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "deepseek-开源生产级升腾推理代码-国产算力换挡提速",
+    "normalizedTitle": "deepseek 开源生产级升腾推理代码 国产算力换挡提速",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 界面"
+    ],
+    "preFilterScore": 135.796129721756
+  },
+  {
+    "id": "folo-1402288885223931904",
+    "title": "随着市场走弱，Vale预计2027年铁矿石产量保持稳定",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/vale-forecasts-steady-iron-ore-output-in-2027-as-market-weakens",
+    "content": "Vale Forecasts Steady Iron Ore Output in 2027 as Market Weakens (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "business",
+    "publishedAt": "2026-12-01T12:47:39.490Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "随着市场走弱-vale预计2027年铁矿石产量保持稳定",
+    "normalizedTitle": "随着市场走弱 vale预计2027年铁矿石产量保持稳定",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 90.79612925949
+  },
+  {
+    "id": "folo-1402288885223931905",
+    "title": "两场战争持续肆虐，居家避难需求激增",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/in-home-shelter-demand-surges-as-two-wars-rage",
+    "content": "In-Home Shelter Demand Surges as Two Wars Rage (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "politics",
+    "publishedAt": "2026-12-01T12:47:39.486Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "两场战争持续肆虐-居家避难需求激增",
+    "normalizedTitle": "两场战争持续肆虐 居家避难需求激增",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 73.796129259486
+  },
+  {
+    "id": "folo-1402288885223931906",
+    "title": "据称德国推迟120亿欧元的Uniper IPO，以便各方竞购股份",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/germany-said-to-delay-12-billion-uniper-ipo-to-allow-stake-bids",
+    "content": "Germany Said to Delay 12 Billion Uniper IPO to Allow Stake Bids (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "business",
+    "publishedAt": "2026-12-01T12:47:39.483Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "据称德国推迟120亿欧元的uniper-ipo-以便各方竞购股份",
+    "normalizedTitle": "据称德国推迟120亿欧元的uniper ipo 以便各方竞购股份",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 90.796129259483
+  },
+  {
+    "id": "folo-1402374976635330562",
+    "title": "欧洲央行就银行税计划向焦尔吉娅·梅洛尼政府发出警告",
+    "url": "https://www.ft.com/content/b2a3df64-4d18-4838-b6c2-ab3b36787892?syn-25a6b1a6=1",
+    "content": "ECB warns Giorgia Meloni’s government over bank tax plans (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "investment",
+    "publishedAt": "2026-12-01T12:47:39.220Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "欧洲央行就银行税计划向焦尔吉娅·梅洛尼政府发出警告",
+    "normalizedTitle": "欧洲央行就银行税计划向焦尔吉娅·梅洛尼政府发出警告",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 77.79612925922
+  },
+  {
+    "id": "folo-1402302446784491526",
+    "title": "古法编程技能持有者应该都懂的一个开源项目。",
+    "url": "https://www.v2ex.com/t/1261367#reply0",
+    "content": "各位，我抽空做了个小东西，对各位资深工程师来说应该是有用的： 代码生成的方式变了，工作台也该跟着变。\n\n2026 年以来，AI Agent 改变了我的开发方式：更多代码由 Agent 生成，我更多在描述任务、看 diff、review 和决定保留什么。\n\n对我的日常用法来说，完整…",
+    "source": "V2EX - 技术 - linglingfa",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "software",
+    "publishedAt": "2026-12-01T12:37:46.387Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "古法编程技能持有者应该都懂的一个开源项目",
+    "normalizedTitle": "古法编程技能持有者应该都懂的一个开源项目",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - linglingfa"
+    ],
+    "preFilterScore": 52.796128666387
+  },
+  {
+    "id": "folo-1402283595485077505",
+    "title": "Hernández de Cos在欧洲央行面临的真正挑战",
+    "url": "https://www.ft.com/content/4bcde274-1bca-4e47-b74e-8f04d9646d9b?syn-25a6b1a6=1",
+    "content": "The real challenge for Hernández de Cos at ECB (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "investment",
+    "publishedAt": "2026-12-01T12:31:42.091Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "hernández-cos在欧洲央行面临的真正挑战",
+    "normalizedTitle": "hernández de cos在欧洲央行面临的真正挑战",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 66.796128302091
+  },
+  {
+    "id": "folo-1402283595501854720",
+    "title": "通胀小幅回落不太可能阻止欧洲央行12月加息",
+    "url": "https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
+    "content": "Dip in inflation unlikely to deter ECB’s December rate rise (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "investment",
+    "publishedAt": "2026-12-01T12:31:42.019Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "通胀小幅回落不太可能阻止欧洲央行12月加息",
+    "normalizedTitle": "通胀小幅回落不太可能阻止欧洲央行12月加息",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 79.796128302019
+  },
+  {
+    "id": "folo-1402283595501854721",
+    "title": "印尼主权财富基金投资主管突然辞职",
+    "url": "https://www.ft.com/content/0ec972ac-6740-472c-9c43-ae7509a5e496?syn-25a6b1a6=1",
+    "content": "Indonesian sovereign wealth fund’s investment boss steps down suddenly (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "investment",
+    "publishedAt": "2026-12-01T12:31:41.949Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "印尼主权财富基金投资主管突然辞职",
+    "normalizedTitle": "印尼主权财富基金投资主管突然辞职",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 90.796128301949
+  },
+  {
+    "id": "folo-1402288885223931917",
+    "title": "Salesforce首席执行官Marc Benioff正疯狂采购AI",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/salesforce-ceo-marc-benioff-is-on-a-buying-binge-for-ai",
+    "content": "Salesforce CEO Marc Benioff Is on a Buying Binge for AI (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T12:15:45.011Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "salesforce首席执行官marc-benioff正疯狂采购ai",
+    "normalizedTitle": "salesforce首席执行官marc benioff正疯狂采购ai",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 82.796127345011
+  },
+  {
+    "id": "folo-1402288885223931920",
+    "title": "忘掉“格林斯潘看跌期权”吧。中国展示了什么才是真正的市场支持",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/forget-the-greenspan-put-china-shows-what-real-market-support-is",
+    "content": "Forget the 'Greenspan Put.' China Shows What Real Market Support Is (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "business",
+    "publishedAt": "2026-12-01T12:15:45.001Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "忘掉“格林斯潘看跌期权”吧-中国展示了什么才是真正的市场支持",
+    "normalizedTitle": "忘掉“格林斯潘看跌期权”吧 中国展示了什么才是真正的市场支持",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 94.796127345001
+  },
+  {
+    "id": "folo-1402288885223931922",
+    "title": "Lundbeck 因癫痫药物在一项关键研究中帮助患者而股价大涨",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/lundbeck-surges-as-epilepsy-drug-helps-patients-in-key-study",
+    "content": "Lundbeck Surges as Epilepsy Drug Helps Patients in Key Study (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "investment",
+    "publishedAt": "2026-12-01T12:15:44.995Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "lundbeck-因癫痫药物在一项关键研究中帮助患者而股价大涨",
+    "normalizedTitle": "lundbeck 因癫痫药物在一项关键研究中帮助患者而股价大涨",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 87.796127344995
+  },
+  {
+    "id": "folo-1402288885223931923",
+    "title": "南非央行行长指出潜在的升级收益",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-chief-flags-potential-upgrade-gains",
+    "content": "South Africa Central Bank Chief Flags Potential Upgrade Gains (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "investment",
+    "publishedAt": "2026-12-01T12:15:44.992Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "南非央行行长指出潜在的升级收益",
+    "normalizedTitle": "南非央行行长指出潜在的升级收益",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 88.796127344992
+  },
+  {
+    "id": "folo-1402283595501854724",
+    "title": "非洲首富丹格特通过尼日利亚一场火爆的IPO为炼油厂筹集20亿美元",
+    "url": "https://www.ft.com/content/399ba199-23f6-4b47-91cf-365ca8e0f923?syn-25a6b1a6=1",
+    "content": "Africa’s richest man Dangote raises 2bn for refinery in bumper Nigeria IPO (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "business",
+    "publishedAt": "2026-12-01T11:59:41.471Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "非洲首富丹格特通过尼日利亚一场火爆的ipo为炼油厂筹集20亿美元",
+    "normalizedTitle": "非洲首富丹格特通过尼日利亚一场火爆的ipo为炼油厂筹集20亿美元",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 94.796126381471
+  },
+  {
+    "id": "folo-1402288885223931930",
+    "title": "为什么 Anthropic 首席执行官 Dario Amodei 正在放缓前沿 AI 的发展",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/why-anthropic-ceo-dario-amodei-is-slowing-frontier-ai-development",
+    "content": "Why Anthropic CEO Dario Amodei Is Slowing Frontier AI Development (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T11:43:43.178Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "为什么-anthropic-首席执行官-dario-amodei-正在放缓前沿",
+    "normalizedTitle": "为什么 anthropic 首席执行官 dario amodei 正在放缓前沿 ai 的发展",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 92.796125423178
+  },
+  {
+    "id": "folo-1402192389136637952",
+    "title": "特朗普收紧移民政策后，美国人口预计将下降",
+    "url": "https://www.ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea?syn-25a6b1a6=1",
+    "content": "US population set to fall after Trump’s immigration crackdown (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "politics",
+    "publishedAt": "2026-12-01T11:11:37.413Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "特朗普收紧移民政策后-美国人口预计将下降",
+    "normalizedTitle": "特朗普收紧移民政策后 美国人口预计将下降",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 81.796123497413
+  },
+  {
+    "id": "folo-1402216813323788288",
+    "title": "AI First, Quality Always: Agentic SDLC Adoption Case Study",
+    "url": "https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/",
+    "content": "",
+    "source": "Presentations > Page #1 - InfoQ - Catherine Weeks",
+    "sourceId": "folo-ai-list-70149738744378368",
+    "category": "ai",
+    "publishedAt": "2026-12-01T11:00:00.634Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "first-quality-always-agentic-sdlc-adoption",
+    "normalizedTitle": "ai first quality always agentic sdlc adoption case study",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Presentations > Page #1 - InfoQ - Catherine Weeks"
+    ],
+    "preFilterScore": 1.796122800634
+  },
+  {
+    "id": "folo-1402184029989437440",
+    "title": "What Happens When Making the Game Becomes the Game? | Spawn",
+    "url": "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H",
+    "content": "Jacob Sansbury discusses Spawn, a platform that integrates game creation with gameplay through AI agents. Users can collaboratively build and modify multiplayer games in real time by conversing with an AI. Spawn also utilizes AI agents across engineering, support, and operations. The speakers note that humans remain essential for identifying valuable problems and extending capabilities beyond what AI agents can achieve independently.",
+    "source": "The a16z Show - content+a16zpodcast@a16z.com (Anish Acharya, Josh Elman, Jacob Sansbury)",
+    "sourceId": "folo-ai-list-43255084704601095",
+    "category": "ai",
+    "publishedAt": "2026-12-01T11:00:00.500Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "what-happens-when-making-game-becomes",
+    "normalizedTitle": "what happens when making the game becomes the game spawn",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "The a16z Show - content+a16zpodcast@a16z.com (Anish Acharya, Josh Elman, Jacob Sansbury)"
+    ],
+    "preFilterScore": 438.7961228005
+  },
+  {
+    "id": "folo-1402896583736983558",
+    "title": "英伟达称美光将在美国投资超 2500 亿美元建半导体制造及研发设施",
+    "url": "https://readhub.cn/topic/8yVOZUaCfo6",
+    "content": "英伟达称，美光科技已宣布在爱达荷州、纽约州和弗吉尼亚州投资超 2500 亿美元，用于先进半导体存储制造及研发，预计可支持超过 9 万个美国就业岗位。 媒体报道\n英伟达：美光拟在美投资超 2500 亿美元用于先进半导体存储器制造和研发\t36Kr/新浪科技\n英伟达：美光宣布在美国投资超…",
+    "source": "Readhub - 每日早报 - 格隆汇",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "investment",
+    "publishedAt": "2026-12-01T10:55:31.017Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "英伟达称美光将在美国投资超-2500-亿美元建半导体制造及研发设施",
+    "normalizedTitle": "英伟达称美光将在美国投资超 2500 亿美元建半导体制造及研发设施",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 格隆汇"
+    ],
+    "preFilterScore": 143.796122531017
+  },
+  {
+    "id": "folo-1402896583736983559",
+    "title": "智元完成新融资，估值超 600 亿元",
+    "url": "https://readhub.cn/topic/8yVEBpj3Kf9",
+    "content": "智元近期完成新一轮融资，融资规模约数十亿元，最新估值已超过 600 亿元。此次融资后，智元的股东阵容进一步多元化。智元目前投资方有国家队背景的国家人工智能大基金，还包括国泰海通、黄浦江资本、天壹资本、Optimas、NH Capital、厚为资本等投资机构，以及正大机器人、华天…",
+    "source": "Readhub - 每日早报 - 界面",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "investment",
+    "publishedAt": "2026-12-01T10:45:36.828Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "智元完成新融资-估值超-600",
+    "normalizedTitle": "智元完成新融资 估值超 600 亿元",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 界面"
+    ],
+    "preFilterScore": 141.796121936828
+  },
+  {
+    "id": "folo-1402212006114635793",
+    "title": "新开发了一个免费的跨平台本地化 ui 原型构建程序 LiorUI，目前支持构建 react、next.js、react native 框架",
+    "url": "https://www.v2ex.com/t/1261343#reply1",
+    "content": "做项目时，自己习惯先把 ui 搭起来，一直使用 v0、blot.new 和 google stitch。blot 到期，没续费。stitch 又感觉用的有些不顺手，就开发了一款免费的桌面端软件，不需要部署，本地化，可以导出 react、next.js、react native…",
+    "source": "V2EX - 技术 - manbudezhu",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "software",
+    "publishedAt": "2026-12-01T10:25:21.384Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "新开发了一个免费的跨平台本地化-原型构建程序-liorui-目前支持构建-react-next",
+    "normalizedTitle": "新开发了一个免费的跨平台本地化 ui 原型构建程序 liorui 目前支持构建 react next js react native 框架",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - manbudezhu"
+    ],
+    "preFilterScore": 50.796120721384
+  },
+  {
+    "id": "folo-1402161666833006595",
+    "title": "Dangote炼油厂将在IPO中派发15亿美元股息",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-refinery-to-pay-1-5-billion-in-special-dividends-on-ipo",
+    "content": "Dangote Refinery to Pay 1.5 Billion of Dividends on IPO (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "business",
+    "publishedAt": "2026-12-01T10:23:39.844Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "dangote炼油厂将在ipo中派发15亿美元股息",
+    "normalizedTitle": "dangote炼油厂将在ipo中派发15亿美元股息",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 82.796120619844
+  },
+  {
+    "id": "folo-1402192389136637958",
+    "title": "通胀与利率追踪器：看看你的国家排名如何",
+    "url": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
+    "content": "Inflation and interest rates tracker: see how your country compares (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "investment",
+    "publishedAt": "2026-12-01T10:23:39.746Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "通胀与利率追踪器-看看你的国家排名如何",
+    "normalizedTitle": "通胀与利率追踪器 看看你的国家排名如何",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 87.796120619746
+  },
+  {
+    "id": "folo-1402212006114635794",
+    "title": "我把 Codex 接到了手机上：Codex Remote 开源了",
+    "url": "https://www.v2ex.com/t/1261339#reply3",
+    "content": "我用 Codex 的方式，越来越像是给它派一个长任务，然后等它自己执行。 比如让它改一个跨多个模块的功能，跑测试、修错误、查日志，或者连续处理一批文件。任务启动之后，真正麻烦的往往不是写第一条指令，而是过程中不断出现新的情况：\n\n命令需要审批\n\n输出需要查看\n\n上下文需要补…",
+    "source": "V2EX - 技术 - DavidYuan",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "software",
+    "publishedAt": "2026-12-01T10:12:42.632Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "codex-接到了手机上-codex-remote-开源了",
+    "normalizedTitle": "我把 codex 接到了手机上 codex remote 开源了",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - DavidYuan"
+    ],
+    "preFilterScore": 49.796119962632
+  },
+  {
+    "id": "folo-1402161666833006597",
+    "title": "人工智能工具正被用于制定员工薪资和加薪幅度",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/ai-tools-are-being-used-to-set-employee-salaries-and-pay-raises",
+    "content": "AI Tools Are Being Used to Set Employee Salaries and Pay Raises (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T10:07:51.702Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "人工智能工具正被用于制定员工薪资和加薪幅度",
+    "normalizedTitle": "人工智能工具正被用于制定员工薪资和加薪幅度",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 90.796119671702
+  },
+  {
+    "id": "folo-1402161666833006598",
+    "title": "尽管股市下跌，美联储仍应加息",
+    "url": "https://www.bloomberg.com/opinion/articles/2026-12-01/federal-reserve-should-raise-interest-rates-despite-drop-in-stocks",
+    "content": "Federal Reserve Should Raise Interest Rates Despite Drop in Stocks (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "investment",
+    "publishedAt": "2026-12-01T10:07:51.698Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "尽管股市下跌-美联储仍应加息",
+    "normalizedTitle": "尽管股市下跌 美联储仍应加息",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 93.796119671698
+  },
+  {
+    "id": "folo-1402121169569488896",
+    "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
+    "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+    "content": "Nvidia reinstated Jensen Huang as CEO after Trump intervened, following Huang's resignation over misconduct; the board cited government input and will strengthen compliance. Anthropic mathematician Levent Alpöge claimed a Lean-verified proof of the Riemann hypothesis developed with Claude, though no readable paper exists. Google's Cogentic published six claimed proofs. Anthropic's record IPO was volatile, falling below its offering price before recovering as markets swung on Nvidia news. Other developments: Anthropic's Claude Ship, OpenAI countersuing Apple, and UN failure on autonomous weapons rules.",
+    "source": "Last Week in AI - Last Week in AI",
+    "sourceId": "folo-ai-list-55984129917681716",
+    "category": "ai",
+    "publishedAt": "2026-12-01T09:59:52.769Z",
+    "fetchedAt": "2026-12-02T00:03:02.903Z",
+    "eventKey": "last-week-349-jensen’s-back-solves",
+    "normalizedTitle": "last week in ai 349 - jensen’s back ai solves maths market swings",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Last Week in AI - Last Week in AI"
+    ],
+    "preFilterScore": 601.796119192769
+  },
+  {
+    "id": "folo-1402161666833006606",
+    "title": "PMI显示，受人工智能和国防需求推动，英国工厂扩张幅度创5月以来新高",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/uk-factories-expand-most-since-may-on-ai-defense-pmi-shows",
+    "content": "UK Factories Expand Most Since May on AI, Defense, PMI Shows (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T09:53:05.358Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "pmi显示-受人工智能和国防需求推动-英国工厂扩张幅度创5月以来新高",
+    "normalizedTitle": "pmi显示 受人工智能和国防需求推动 英国工厂扩张幅度创5月以来新高",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 87.796118785358
+  },
+  {
+    "id": "folo-1402626201050075138",
+    "title": "Amazon releases its first open-weight model, Ergo",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "content": "Comments on Hacker News | Source",
+    "source": "Hacker News",
+    "sourceId": "folo-ai-list-52325519371718656",
+    "category": "software",
+    "publishedAt": "2026-12-01T09:52:57.443Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "amazon-releases-its-first-open-weight-model",
+    "normalizedTitle": "amazon releases its first open-weight model ergo",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Hacker News"
+    ],
+    "preFilterScore": -56.203881222557
+  },
+  {
+    "id": "folo-1402071347177209863",
+    "title": "Rystad警告：2027年石油市场面临“巨大、巨大”的过剩",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/global-oil-market-risks-big-big-surplus-in-2027-rystad-warns",
+    "content": "Oil Market Risks 'Big, Big Surplus' in 2027, Rystad Warns (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "business",
+    "publishedAt": "2026-12-01T08:47:31.339Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "rystad警告-2027年石油市场面临“巨大-巨大”的过剩",
+    "normalizedTitle": "rystad警告 2027年石油市场面临“巨大 巨大”的过剩",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 84.796114851339
+  },
+  {
+    "id": "folo-1402071347177209869",
+    "title": "住房市场降温，迪拜开发商竞逐办公楼热潮",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/dubai-developers-chase-office-boom-as-housing-market-cools",
+    "content": "Dubai Developers Chase Office Boom as Housing Market Cools (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "software",
+    "publishedAt": "2026-12-01T08:32:11.484Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "住房市场降温-迪拜开发商竞逐办公楼热潮",
+    "normalizedTitle": "住房市场降温 迪拜开发商竞逐办公楼热潮",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 85.796113931484
+  },
+  {
+    "id": "folo-1402071347177209874",
+    "title": "液化天然气流入缓解库存大量减少，欧洲天然气价格下跌",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/european-gas-slips-as-lng-flows-temper-heavy-storage-withdrawals",
+    "content": "European Gas Slips as LNG Flows Temper Heavy Storage Withdrawals (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T08:15:35.563Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "液化天然气流入缓解库存大量减少-欧洲天然气价格下跌",
+    "normalizedTitle": "液化天然气流入缓解库存大量减少 欧洲天然气价格下跌",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 91.796112935563
+  },
+  {
+    "id": "folo-1402071347177209876",
+    "title": "南非股市跑赢新兴市场同行，避开了 AI 风波最严重的冲击",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-stocks-beat-em-peers-as-they-skip-worst-of-ai-drama",
+    "content": "South Africa Stocks Beat EM Peers as They Skip Worst of AI Drama (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T08:15:34.994Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "南非股市跑赢新兴市场同行-避开了-风波最严重的冲击",
+    "normalizedTitle": "南非股市跑赢新兴市场同行 避开了 ai 风波最严重的冲击",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 91.796112934994
+  },
+  {
+    "id": "folo-1402030916418678785",
+    "title": "Google 更新 FAQ，彻底允许第三方 headless 调用 agy",
+    "url": "https://www.v2ex.com/t/1261297#reply6",
+    "content": "Google updated its FAQ to permit third parties to call the unmodified Antigravity CLI in headless mode (agy -p). This includes invoking it as a tool or subagent from another coding agent or harness, using personal Google Antigravity subscription quotas. Previously, such third-party wrapping and calling was not allowed. The updated terms now explicitly permit this use.",
+    "source": "V2EX - 技术 - jtacm",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "ai",
+    "publishedAt": "2026-12-01T08:09:47.951Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "google-faq-彻底允许第三方-headless-agy",
+    "normalizedTitle": "google 更新 faq 彻底允许第三方 headless 调用 agy",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - jtacm"
+    ],
+    "preFilterScore": 281.796112587951
+  },
+  {
+    "id": "folo-1402121320463872019",
+    "title": "感觉 agy cli 好慢呀",
+    "url": "https://www.v2ex.com/t/1261294#reply2",
+    "content": "不知道是模型慢，还是 agent 慢，还是都慢 一个需求：给 claude code 可能 1、2 分钟就搞出来了，让 agy 来搞，弄了 20 多分钟还没弄完\n 这是正常的吗？\n 买的黑五的 gemini 100 刀的那个版本",
+    "source": "V2EX - 技术 - maxwellz",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "ai",
+    "publishedAt": "2026-12-01T08:05:13.427Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "agy-cli-好慢呀",
+    "normalizedTitle": "感觉 agy cli 好慢呀",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - maxwellz"
+    ],
+    "preFilterScore": 25.796112313427
+  },
+  {
+    "id": "folo-1402896583736983560",
+    "title": "宇树科技与中石油旗下公司共设具身智能科技公司",
+    "url": "https://readhub.cn/topic/8yV4Bg8Ezl9",
+    "content": "中石油（雄安）具身智能科技有限公司成立，注册资本 4800 万元，经营范围包含智能机器人的研发、人工智能基础软件开发、人工智能应用软件开发、人工智能理论与算法软件开发等。该公司由宇树科技、中国石油天然气集团有限公司旗下中国石油集团昆仑制造有限公司等共同持股。 媒体报道\n宇树科技与中石…",
+    "source": "Readhub - 每日早报 - 36Kr",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "software",
+    "publishedAt": "2026-12-01T07:51:36.408Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "宇树科技与中石油旗下公司共设具身智能科技公司",
+    "normalizedTitle": "宇树科技与中石油旗下公司共设具身智能科技公司",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 36Kr"
+    ],
+    "preFilterScore": 144.796111496408
+  },
+  {
+    "id": "folo-1402030916418678800",
+    "title": "大佬们.AI 在测试工作中有哪些提效点,目前探索了但不理想",
+    "url": "https://www.v2ex.com/t/1261281#reply6",
+    "content": "1.公司买的 cursor,针对测试工作有哪些提效点,目前探索 用 ai 解析 PRD 生成用例 制造数据 根据用例生成自动化脚本, 用 ai 去扫描提测版本的重点改动,确定重要测试范围 目前对于 1)用例生成帮助挺大,\n 2)制造数据目前有点用,业务复杂度上来就得人工指定…",
+    "source": "V2EX - 技术 - 1115746521",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "ai",
+    "publishedAt": "2026-12-01T07:29:08.724Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "大佬们-在测试工作中有哪些提效点-目前探索了但不理想",
+    "normalizedTitle": "大佬们 ai 在测试工作中有哪些提效点 目前探索了但不理想",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - 1115746521"
+    ],
+    "preFilterScore": 49.796110148724
+  },
+  {
+    "id": "folo-1402030916418678805",
+    "title": "AI 把需求/伪需求的定义改变了 以",
+    "url": "https://www.v2ex.com/t/1261279#reply0",
+    "content": "前：软件成本高，花那么多时间做出来,是否满足用户需要最大公约数，有人用/付费吗？ 现在：软件成本低，花几天做出来，有人用/付费吗？用户能自己搓一个吗？",
+    "source": "V2EX - 技术 - davidlau",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "ai",
+    "publishedAt": "2026-12-01T07:27:34.367Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "把需求-伪需求的定义改变了",
+    "normalizedTitle": "ai 把需求 伪需求的定义改变了 以",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - davidlau"
+    ],
+    "preFilterScore": -13.203889945633
+  },
+  {
+    "id": "folo-1401981117917052934",
+    "title": "英国 ClearScore 将推出 AI 智能体，帮助用户获取信贷",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/uk-s-clearscore-to-roll-out-ai-agents-to-help-users-tap-credit",
+    "content": "UK's ClearScore to Roll Out AI Agents to Help Users Tap Credit (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T07:23:13.917Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "clearscore-将推出-智能体-帮助用户获取信贷",
+    "normalizedTitle": "英国 clearscore 将推出 ai 智能体 帮助用户获取信贷",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 89.796109793917
+  },
+  {
+    "id": "folo-1401981117917052933",
+    "title": "土耳其经济增长3%，紧缩政策令前景蒙上阴影",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/turkey-economy-grows-3-with-tight-policy-clouding-outlook",
+    "content": "Turkey Economy Grows 3% With Tight Policy Clouding Outlook (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "politics",
+    "publishedAt": "2026-12-01T07:23:13.007Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "土耳其经济增长3-紧缩政策令前景蒙上阴影",
+    "normalizedTitle": "土耳其经济增长3 紧缩政策令前景蒙上阴影",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 85.796109793007
+  },
+  {
+    "id": "folo-1401981117917052940",
+    "title": "Dangote考虑在IPO后将炼油厂在美国交叉上市",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-weighs-us-cross-listing-of-refinery-business-after-ipo",
+    "content": "Dangote Weighs US Cross-Listing of Refinery After IPO (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "business",
+    "publishedAt": "2026-12-01T07:12:02.976Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "dangote考虑在ipo后将炼油厂在美国交叉上市",
+    "normalizedTitle": "dangote考虑在ipo后将炼油厂在美国交叉上市",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 80.796109122976
+  },
+  {
+    "id": "folo-1401944578801545218",
+    "title": "AI 时代小公司的担忧",
+    "url": "https://www.v2ex.com/t/1261275#reply0",
+    "content": "昨天发现公司的某个系统被渗透攻击了,排查下来发现是以前遗留的一个 bug,然后着急忙慌地进行修复. 本来像我们这种小公司(虽然公司规模体量大,但是软件化方面感觉还是小公司规模^_^)内部用的系统,在以前,没人也不值得别人来花心思攻击;现在 AI 时代,对那种小公司的老旧系统之类的…",
+    "source": "V2EX - 技术 - tramm",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "ai",
+    "publishedAt": "2026-12-01T07:07:56.986Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "时代小公司的担忧",
+    "normalizedTitle": "ai 时代小公司的担忧",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - tramm"
+    ],
+    "preFilterScore": 52.796108876986
+  },
+  {
+    "id": "folo-1401981119997444097",
+    "title": "上海地铁致歉！新票价实施首日，部分计次票出现展码卡顿、停滞等状况，Metro大都会软件已修复，发布银行卡绑定问题4点提醒 | 原文",
+    "url": "https://t.me/wxbyg/8710",
+    "content": "Shanghai Metro apologized after some users of multi-ride tickets experienced QR code loading and stalling issues on the first day of new fares. It expanded capacity and fixed the Metro Dajiaohui app problem, restoring the system by 9:20 a.m. It also issued four reminders about bank card binding.",
+    "source": "微信搬运工 - Telegram Channel",
+    "sourceId": "folo-ai-list-53366652701156355",
+    "category": "social",
+    "publishedAt": "2026-12-01T07:02:27.361Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "上海地铁致歉-新票价实施首日-部分计次票出现展码卡顿-停滞等状况-metro大都会软件已修复-发布银行卡绑定问题4点提醒",
+    "normalizedTitle": "上海地铁致歉 新票价实施首日 部分计次票出现展码卡顿 停滞等状况 metro大都会软件已修复 发布银行卡绑定问题4点提醒 原文",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "微信搬运工 - Telegram Channel"
+    ],
+    "preFilterScore": 207.796108547361
+  },
+  {
+    "id": "folo-1401941961320968195",
+    "title": "大家怎么解决 win 的 computer use 抢鼠标问题",
+    "url": "https://www.v2ex.com/t/1261267#reply2",
+    "content": "我是多显示器和 ai 不同显示器可以干不同的事 但是 ai 总是来抢我的鼠标 gpt 给了我两个解决方案一个是多鼠标的应用 但是要花钱 另一个方案是更新到测试版的 win11 有个虚拟桌面的功能 结果更新了发现是灰度测试 没有灰度到我 现在真不知道咋办了",
+    "source": "V2EX - 技术 - Planarians",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "ai",
+    "publishedAt": "2026-12-01T06:58:40.081Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "大家怎么解决-win-computer-use-抢鼠标问题",
+    "normalizedTitle": "大家怎么解决 win 的 computer use 抢鼠标问题",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - Planarians"
+    ],
+    "preFilterScore": 38.796108320081
+  },
+  {
+    "id": "folo-1401917599561822210",
+    "title": "哈吉米真好用啊！",
+    "url": "https://www.v2ex.com/t/1261259#reply0",
+    "content": "先把代码给 gemini 第一份提示词：让这个快 100 倍\n 删掉一半代码库，却不破坏任何功能\n 把我们修过的每一个 bug 都变成一个属性测试\n 找出所有隐式不变量，要么形式化证明它们，要么找出反例\n 然后让 gemini 给出方案让反重力/CODEX 做。\n 然后第二份提示词…",
+    "source": "V2EX - 技术 - syyyyy",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "ai",
+    "publishedAt": "2026-12-01T06:39:46.390Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "哈吉米真好用啊",
+    "normalizedTitle": "哈吉米真好用啊",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - syyyyy"
+    ],
+    "preFilterScore": 53.79610718639
+  },
+  {
+    "id": "folo-1401892876723437572",
+    "title": "澳大利亚遭遇自20世纪80年代以来最严重的房屋市场低迷",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/australia-suffering-worst-housing-market-downturn-since-1980s",
+    "content": "Australia Suffering Worst Home Market Downturn Since 1980s (www.bloomberg.com) 11-30",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "business",
+    "publishedAt": "2026-12-01T06:07:42.735Z",
+    "fetchedAt": "2026-12-02T00:03:07.215Z",
+    "eventKey": "澳大利亚遭遇自20世纪80年代以来最严重的房屋市场低迷",
+    "normalizedTitle": "澳大利亚遭遇自20世纪80年代以来最严重的房屋市场低迷",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 85.796105262735
+  },
+  {
+    "id": "folo-1401892876723437573",
+    "title": "全球市值最高的电商股票，很大程度上得益于欧盟的小包裹关税",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/world-s-top-e-commerce-stock-owes-much-to-eu-s-small-parcel-duty",
+    "content": "The world's most valuable e-commerce stock benefits significantly from the EU's small-parcel duty, according to Bloomberg.",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "politics",
+    "publishedAt": "2026-12-01T05:51:51.873Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "全球市值最高的电商股票-很大程度上得益于欧盟的小包裹关税",
+    "normalizedTitle": "全球市值最高的电商股票 很大程度上得益于欧盟的小包裹关税",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 123.796104311873
+  },
+  {
+    "id": "folo-1401894629523091464",
+    "title": "英伟达风波中的卢比奥：如何在对华强硬与忠于特朗普之间取得平衡",
+    "url": "https://cn.wsj.com/articles/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A3%8E%E6%B3%A2%E4%B8%AD%E7%9A%84%E5%8D%A2%E6%AF%94%E5%A5%A5-%E5%A6%82%E4%BD%95%E5%9C%A8%E5%AF%B9%E5%8D%8E%E5%BC%BA%E7%A1%AC%E4%B8%8E%E5%BF%A0%E4%BA%8E%E7%89%B9%E6%9C%97%E6%99%AE%E4%B9%8B%E9%97%B4%E5%8F%96%E5%BE%97%E5%B9%B3%E8%A1%A1-2453d743",
+    "content": "Secretary of State Marco Rubio kept his distance from Nvidia CEO Jensen Huang and authored the memo that triggered the scandal. The episode illustrates Rubio's effort to balance hardline China policy with loyalty to Trump.",
+    "source": "华尔街日报",
+    "sourceId": "folo-ai-list-96796985521440779",
+    "category": "politics",
+    "publishedAt": "2026-12-01T05:36:00.956Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "英伟达风波中的卢比奥-如何在对华强硬与忠于特朗普之间取得平衡",
+    "normalizedTitle": "英伟达风波中的卢比奥 如何在对华强硬与忠于特朗普之间取得平衡",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "华尔街日报"
+    ],
+    "preFilterScore": 223.796103360956
+  },
+  {
+    "id": "folo-1401869522419245057",
+    "title": "人工智能如何成为全球金融业面临的最大威胁",
+    "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1",
+    "content": "How AI became the biggest threat to global finance (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "ai",
+    "publishedAt": "2026-12-01T05:35:46.037Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "人工智能如何成为全球金融业面临的最大威胁",
+    "normalizedTitle": "人工智能如何成为全球金融业面临的最大威胁",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 70.796103346037
+  },
+  {
+    "id": "folo-1401892876723437578",
+    "title": "西班牙大选：全球左翼英雄佩德罗·桑切斯并未给自己阵营帮上忙",
+    "url": "https://www.bloomberg.com/opinion/articles/2026-12-01/spain-election-hero-of-the-global-left-pedro-sanchez-did-his-own-side-no-favors",
+    "content": "Spain Election: Hero of the Global Left Pedro Sanchez Did His Own Side No Favors (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "politics",
+    "publishedAt": "2026-12-01T05:19:57.588Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "西班牙大选-全球左翼英雄佩德罗·桑切斯并未给自己阵营帮上忙",
+    "normalizedTitle": "西班牙大选 全球左翼英雄佩德罗·桑切斯并未给自己阵营帮上忙",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 107.796102397588
+  },
+  {
+    "id": "folo-1401869522419245058",
+    "title": "OpenAI 的高风险融资",
+    "url": "https://www.ft.com/content/18f6e7ee-f81c-4373-849f-4edbcf2eab18?syn-25a6b1a6=1",
+    "content": "OpenAI’s high-stakes fundraising (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "business",
+    "publishedAt": "2026-12-01T05:19:57.266Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "openai-的高风险融资",
+    "normalizedTitle": "openai 的高风险融资",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 52.796102397266
+  },
+  {
+    "id": "folo-1401869522419245059",
+    "title": "法国称美国准备下调香槟关税",
+    "url": "https://www.ft.com/content/2c864a46-d227-40c4-8404-5df95bf0ed0d?syn-25a6b1a6=1",
+    "content": "France says the US is ready to lower champagne tariffs (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "politics",
+    "publishedAt": "2026-12-01T05:19:57.244Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "法国称美国准备下调香槟关税",
+    "normalizedTitle": "法国称美国准备下调香槟关税",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 74.796102397244
+  },
+  {
+    "id": "folo-1401869522436022272",
+    "title": "随着AI热潮退却，全球最大矿业公司损失5000亿美元",
+    "url": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194?syn-25a6b1a6=1",
+    "content": "World’s biggest miners suffer 500bn hit as AI boom fades (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "ai",
+    "publishedAt": "2026-12-01T05:19:57.054Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "随着ai热潮退却-全球最大矿业公司损失5000亿美元",
+    "normalizedTitle": "随着ai热潮退却 全球最大矿业公司损失5000亿美元",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 76.796102397054
+  },
+  {
+    "id": "folo-1401869522436022275",
+    "title": "在美国新的芯片管制措施出台之际，Nscale与中国的人工智能交易面临审查",
+    "url": "https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f?syn-25a6b1a6=1",
+    "content": "Nscale’s Chinese AI deals face scrutiny amid new US chip controls (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "ai",
+    "publishedAt": "2026-12-01T05:19:56.972Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "在美国新的芯片管制措施出台之际-nscale与中国的人工智能交易面临审查",
+    "normalizedTitle": "在美国新的芯片管制措施出台之际 nscale与中国的人工智能交易面临审查",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 85.796102396972
+  },
+  {
+    "id": "folo-1402003976102010880",
+    "title": "一大批程序员，正在被AI挤下牌桌",
+    "url": "https://www.36kr.com/p/4093141346484997",
+    "content": "AI is reshaping software engineering jobs in China. Interviews with five programmers show AI now handles up to 80% of routine coding, shifting their role to managing and reviewing AI output. Companies increasingly require AI skills, and hiring has tightened. Some programmers move into AI product management, e-commerce, teaching, or content creation. However, AI is costly, efficiency gains often translate into more work rather than fewer hours, and many remain uncertain about their career stability.",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "ai",
+    "publishedAt": "2026-12-01T04:05:16.053Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "一大批程序员-正在被ai挤下牌桌",
+    "normalizedTitle": "一大批程序员 正在被ai挤下牌桌",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 504.796097916053
+  },
+  {
+    "id": "folo-1401799337486336009",
+    "title": "中国股票融资买入额创2024年以来最快增速",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-stock-margin-purchases-rise-at-fastest-pace-since-2024",
+    "content": "Chinese Stock Margin Purchases Rise at Fastest Pace Since 2024 (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "business",
+    "publishedAt": "2026-12-01T04:02:01.071Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "中国股票融资买入额创2024年以来最快增速",
+    "normalizedTitle": "中国股票融资买入额创2024年以来最快增速",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 89.796097721071
+  },
+  {
+    "id": "folo-1401799337486336010",
+    "title": "卡尼警告：加拿大遭入侵后，AI网络风险正在加剧",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach",
+    "content": "Carney Warns AI Cyber Risk is Growing After Canada Breach (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T04:02:01.068Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "卡尼警告-加拿大遭入侵后-ai网络风险正在加剧",
+    "normalizedTitle": "卡尼警告 加拿大遭入侵后 ai网络风险正在加剧",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 84.796097721068
+  },
+  {
+    "id": "folo-1401799337486336011",
+    "title": "紧急：加拿大政府发现疑似借助人工智能实施的网络攻击，警告部分服务可能下线",
+    "url": "https://www.bloomberg.com/en/news/thp/2026-12-01/ap-newsalert-canada-detects-a-suspected-ai-assisted-cyberattack-on-its-networks-and-warns-some-online-services-may-be-taken",
+    "content": "URGENT: Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T04:02:01.061Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "加拿大政府发现疑似借助人工智能实施的网络攻击-警告部分服务可能下线",
+    "normalizedTitle": "紧急 加拿大政府发现疑似借助人工智能实施的网络攻击 警告部分服务可能下线",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 132.796097721061
+  },
+  {
+    "id": "folo-1401779730390114304",
+    "title": "人工智能热潮推动韩国年度出口额首次达到1万亿美元",
+    "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8",
+    "content": "AI boom boosts South Korea’s annual exports to 1tn for first time (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "ai",
+    "publishedAt": "2026-12-01T04:02:00.956Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "人工智能热潮推动韩国年度出口额首次达到1万亿美元",
+    "normalizedTitle": "人工智能热潮推动韩国年度出口额首次达到1万亿美元",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 85.796097720956
+  },
+  {
+    "id": "folo-1401829405327638530",
+    "title": "中国的人工智能创业者正试图离开中国",
+    "url": "https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country",
+    "content": "China’s AI entrepreneurs are seeking to leave the country, according to The Economist.",
+    "source": "经济学人最新报道",
+    "sourceId": "folo-ai-list-41446022334078979",
+    "category": "ai",
+    "publishedAt": "2026-12-01T03:20:28.324Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "中国的人工智能创业者正试图离开中国",
+    "normalizedTitle": "中国的人工智能创业者正试图离开中国",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "经济学人最新报道"
+    ],
+    "preFilterScore": 87.796095228324
+  },
+  {
+    "id": "folo-1401829405327638532",
+    "title": "为 AI 生成的文本添加水印变得越来越容易",
+    "url": "https://www.economist.com/science-and-technology/2026/11/30/watermarking-ai-generated-text-is-getting-easier",
+    "content": "Watermarking AI-generated text is becoming easier, according to The Economist.",
+    "source": "经济学人最新报道",
+    "sourceId": "folo-ai-list-41446022334078979",
+    "category": "ai",
+    "publishedAt": "2026-12-01T03:20:28.286Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "生成的文本添加水印变得越来越容易",
+    "normalizedTitle": "为 ai 生成的文本添加水印变得越来越容易",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "经济学人最新报道"
+    ],
+    "preFilterScore": 79.796095228286
+  },
+  {
+    "id": "folo-1401799337486336022",
+    "title": "尽管市场动荡，AI芯片热潮仍推动韩国出口增长",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-korea-exports-extend-robust-growth-despite-ai-market-rout",
+    "content": "AI-Driven Chip Boom Powers Korea Exports Despite Market Turmoil (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "business",
+    "publishedAt": "2026-12-01T03:20:28.013Z",
+    "fetchedAt": "2026-12-02T00:03:13.066Z",
+    "eventKey": "尽管市场动荡-ai芯片热潮仍推动韩国出口增长",
+    "normalizedTitle": "尽管市场动荡 ai芯片热潮仍推动韩国出口增长",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 90.796095228013
+  },
+  {
+    "id": "folo-1401799337486336034",
+    "title": "新加坡推动打造亚洲枢纽，吸引数十家人工智能企业",
+    "url": "https://www.bloomberg.com/news/features/2026-11-30/singapore-draws-dozens-of-ai-firms-in-asia-hub-push",
+    "content": "Singapore Draws Dozens of AI Firms in Asia Hub Push (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T03:20:27.971Z",
+    "fetchedAt": "2026-12-02T00:03:17.255Z",
+    "eventKey": "新加坡推动打造亚洲枢纽-吸引数十家人工智能企业",
+    "normalizedTitle": "新加坡推动打造亚洲枢纽 吸引数十家人工智能企业",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 78.796095227971
+  },
+  {
+    "id": "folo-1401799338560077826",
+    "title": "韩国押注人工智能热潮能够持续到抗击通胀之战结束",
+    "url": "https://www.bloomberg.com/opinion/articles/2026-11-30/south-korea-bets-the-ai-boom-can-outlast-the-inflation-fight",
+    "content": "South Korea Bets the AI Boom Can Outlast the Inflation Fight (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T03:20:27.867Z",
+    "fetchedAt": "2026-12-02T00:03:17.255Z",
+    "eventKey": "韩国押注人工智能热潮能够持续到抗击通胀之战结束",
+    "normalizedTitle": "韩国押注人工智能热潮能够持续到抗击通胀之战结束",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 87.796095227867
+  },
+  {
+    "id": "folo-1401799338560077827",
+    "title": "获黑石支持的 Crux AI 计划将芯片贷款规模扩大至290亿美元",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/blackstone-backed-crux-ai-aims-to-boost-chip-loan-to-29-billion",
+    "content": "Blackstone-Backed Crux AI Aims to Boost Chip Loan to 29 Billion (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T03:20:27.864Z",
+    "fetchedAt": "2026-12-02T00:03:17.255Z",
+    "eventKey": "获黑石支持的-crux-计划将芯片贷款规模扩大至290亿美元",
+    "normalizedTitle": "获黑石支持的 crux ai 计划将芯片贷款规模扩大至290亿美元",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 90.796095227864
+  },
+  {
+    "id": "folo-1401799338560077831",
+    "title": "AI军备竞赛迎来新战线：安全",
+    "url": "https://www.bloomberg.com/opinion/articles/2026-11-30/the-ai-arms-race-has-a-new-front-safety",
+    "content": "The AI Arms Race Has a New Front: Safety (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T03:20:27.848Z",
+    "fetchedAt": "2026-12-02T00:03:17.255Z",
+    "eventKey": "ai军备竞赛迎来新战线",
+    "normalizedTitle": "ai军备竞赛迎来新战线 安全",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 67.796095227848
+  },
+  {
+    "id": "folo-1401799338560077834",
+    "title": "亚马逊凭借其人工智能芯片向英伟达发起挑战",
+    "url": "https://www.bloomberg.com/news/features/2026-11-30/amazon-desafia-a-nvidia-con-sus-chips-de-inteligencia-artificial",
+    "content": "Amazon desafía a Nvidia con sus chips de inteligencia artificial (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T03:20:27.837Z",
+    "fetchedAt": "2026-12-02T00:03:17.255Z",
+    "eventKey": "亚马逊凭借其人工智能芯片向英伟达发起挑战",
+    "normalizedTitle": "亚马逊凭借其人工智能芯片向英伟达发起挑战",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 91.796095227837
+  },
+  {
+    "id": "folo-1401799338560077842",
+    "title": "Apple与新闻出版商合作，提升Siri AI回答质量",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-teams-up-with-news-publishers-to-improve-siri-ai-responses",
+    "content": "Apple Teams Up With News Publishers to Improve Siri AI Responses (www.bloomberg.com) 12-01",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T03:20:27.810Z",
+    "fetchedAt": "2026-12-02T00:03:17.255Z",
+    "eventKey": "apple与新闻出版商合作-提升siri-ai回答质量",
+    "normalizedTitle": "apple与新闻出版商合作 提升siri ai回答质量",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 91.79609522781
+  },
+  {
+    "id": "folo-1401799338560077849",
+    "title": "Amodei支持Burnham推动达成全球人工智能安全协议",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/burnham-seeks-urgent-global-guardrails-on-ai-after-cyber-attack",
+    "content": "Amodei Endorses Burnham's Push for Global AI Safety Deal (www.bloomberg.com) 11-30",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T03:20:27.769Z",
+    "fetchedAt": "2026-12-02T00:03:17.255Z",
+    "eventKey": "amodei支持burnham推动达成全球人工智能安全协议",
+    "normalizedTitle": "amodei支持burnham推动达成全球人工智能安全协议",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 83.796095227769
+  },
+  {
+    "id": "folo-1401799338560077850",
+    "title": "Anthropic 和 OpenAI 首席执行官呼吁限制先进 AI 系统",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development",
+    "content": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems (www.bloomberg.com) 11-30",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T03:20:27.766Z",
+    "fetchedAt": "2026-12-02T00:03:17.255Z",
+    "eventKey": "anthropic-openai-首席执行官呼吁限制先进",
+    "normalizedTitle": "anthropic 和 openai 首席执行官呼吁限制先进 ai 系统",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 89.796095227766
+  },
+  {
+    "id": "folo-1401799339482824712",
+    "title": "光纤网络运营商 Zayo 推迟公开发行 ABS",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-20/fiber-network-operator-zayo-delays-public-abs-sale-until-2027",
+    "content": "Fiber Network Operator Zayo Delays Public ABS Sale (www.bloomberg.com) 11-21",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "software",
+    "publishedAt": "2026-12-01T03:20:27.684Z",
+    "fetchedAt": "2026-12-02T00:03:17.256Z",
+    "eventKey": "光纤网络运营商-zayo-推迟公开发行-abs",
+    "normalizedTitle": "光纤网络运营商 zayo 推迟公开发行 abs",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 77.796095227684
+  },
+  {
+    "id": "folo-1401799339482824713",
+    "title": "黑客将暴露的 AI 模型改造成网络犯罪工具",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-10-22/hackers-morph-exposed-ai-models-into-tools-for-cybercrime",
+    "content": "Hackers Morph Exposed AI Models Into Tools for Cybercrime (www.bloomberg.com) 10-22",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-01T03:20:27.681Z",
+    "fetchedAt": "2026-12-02T00:03:17.256Z",
+    "eventKey": "黑客将暴露的-模型改造成网络犯罪工具",
+    "normalizedTitle": "黑客将暴露的 ai 模型改造成网络犯罪工具",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 84.796095227681
+  },
+  {
+    "id": "folo-1401779730390114309",
+    "title": "贝恩资本负责人警告：AI黑客攻击正推高企业成本",
+    "url": "https://www.ft.com/content/b7d51eaa-f297-4199-a68c-03ac1b1d112e?syn-25a6b1a6=1",
+    "content": "AI hacking is pushing up costs for companies, warns Bain Capital boss (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "ai",
+    "publishedAt": "2026-12-01T03:20:26.929Z",
+    "fetchedAt": "2026-12-02T00:03:17.256Z",
+    "eventKey": "贝恩资本负责人警告-ai黑客攻击正推高企业成本",
+    "normalizedTitle": "贝恩资本负责人警告 ai黑客攻击正推高企业成本",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 89.796095226929
+  },
+  {
+    "id": "folo-1401779730390114322",
+    "title": "英国福利系统遭网络攻击后，伯纳姆警告称人工智能已到“临界点”",
+    "url": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
+    "content": "Burnham warns of AI ‘tipping point’ after cyber attack on UK welfare system (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "ai",
+    "publishedAt": "2026-12-01T03:20:26.614Z",
+    "fetchedAt": "2026-12-02T00:03:17.256Z",
+    "eventKey": "英国福利系统遭网络攻击后-伯纳姆警告称人工智能已到“临界点”",
+    "normalizedTitle": "英国福利系统遭网络攻击后 伯纳姆警告称人工智能已到“临界点”",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 95.796095226614
+  },
+  {
+    "id": "folo-1401779730390114325",
+    "title": "美国金融体系需要为人工智能革命进行升级",
+    "url": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
+    "content": "The US financial system needs updating for the AI revolution (www.ft.com) 12-01",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "ai",
+    "publishedAt": "2026-12-01T03:20:26.551Z",
+    "fetchedAt": "2026-12-02T00:03:17.256Z",
+    "eventKey": "美国金融体系需要为人工智能革命进行升级",
+    "normalizedTitle": "美国金融体系需要为人工智能革命进行升级",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 80.796095226551
+  },
+  {
+    "id": "folo-1401743644007870464",
+    "title": "闭源软件还有未来吗",
+    "url": "https://www.v2ex.com/t/1261179#reply20",
+    "content": "今天下载试用了下 OpenIdea 发现整体的体验和 IntelliJ Idea 很接近了，甚至都还有插件系统\n\n加上 Tauri + Rust 的优势，相信取代 IntelliJ Idea 指日可待\n\n但是在喜迎开源平替以及看乐子的同时\n\n我突然意识到 AI…",
+    "source": "V2EX - 技术 - night5inger",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "software",
+    "publishedAt": "2026-12-01T02:50:22.220Z",
+    "fetchedAt": "2026-12-02T00:03:22.536Z",
+    "eventKey": "闭源软件还有未来吗",
+    "normalizedTitle": "闭源软件还有未来吗",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - night5inger"
+    ],
+    "preFilterScore": 42.79609342222
+  },
+  {
+    "id": "folo-1401654898457587724",
+    "title": "开源的每日热点 api 增加了管理后台配置和 X(推特) 帖子监控，更强大、更友好、更容易配置的系统",
+    "url": "https://www.v2ex.com/t/1261124#reply3",
+    "content": "周末继续完善自己的 daily-hot-api，之前的项目配置对很多新手或者运维不是很友好，每次都需要修改.env 配置，然后重启。 现在把很多配置放到了管理后台里，配置后自动生效。\n\n本次功能更新\n增加管理员后台系统，配置变量，查看和触发定时任务\n增加 x 帖子监控功能\n预览…",
+    "source": "V2EX - 技术 - ttkit",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "software",
+    "publishedAt": "2026-12-01T01:09:52.282Z",
+    "fetchedAt": "2026-12-02T00:03:22.536Z",
+    "eventKey": "开源的每日热点-api-增加了管理后台配置和-帖子监控-更强大-更友好",
+    "normalizedTitle": "开源的每日热点 api 增加了管理后台配置和 x 推特 帖子监控 更强大 更友好 更容易配置的系统",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - ttkit"
+    ],
+    "preFilterScore": 51.796087392282
+  }
+]
