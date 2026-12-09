@@ -1,0 +1,32 @@
+{
+  "observedByCategory": {
+    "tech": 233,
+    "ai": 53,
+    "business": 14,
+    "investment": 57,
+    "software": 32,
+    "politics": 9,
+    "social": 4
+  },
+  "selectedByCategory": {
+    "tech": 16,
+    "ai": 38,
+    "business": 14,
+    "investment": 22,
+    "software": 14,
+    "politics": 9,
+    "social": 4
+  },
+  "finalByCategory": {
+    "tech": 16,
+    "ai": 38,
+    "business": 14,
+    "investment": 22,
+    "software": 14,
+    "politics": 9,
+    "social": 4
+  },
+  "deficitCategories": [],
+  "totalObservedEvents": 402,
+  "totalSelectedEvents": 117
+}
