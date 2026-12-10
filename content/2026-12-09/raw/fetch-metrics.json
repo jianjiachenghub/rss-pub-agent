@@ -1,0 +1,11 @@
+{
+  "startedAt": "2026-12-10T00:04:52.597Z",
+  "primaryItemsFetched": 535,
+  "primaryItemsRetained": 526,
+  "eventCandidates": 407,
+  "rawCandidates": 117,
+  "backfillItemsFetched": 4,
+  "sourceErrors": 0,
+  "degradedMode": "none",
+  "finishedAt": "2026-12-10T00:05:31.304Z"
+}
