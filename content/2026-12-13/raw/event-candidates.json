@@ -1,0 +1,914 @@
+[
+  {
+    "id": "folo-1420311435514150913",
+    "title": "OpenAI 发布 12 篇数学手稿 涉及abc猜想与扩展黎曼猜想",
+    "url": "https://readhub.cn/topic/8yoZdzTiVTA",
+    "content": "OpenAI 在 GitHub 数学研究仓库新增 12 篇落款 12 月 11 日的手稿，分三个系列。第一组 8 篇聚焦超越数论，覆盖算术张量几何、Schanuel 猜想等多个方向。第二组 3 篇围绕丢番图问题，涉及 abc 猜想、Vojta 猜想等。第三组仅 1 篇 145…",
+    "source": "Readhub - 每日早报 - 格隆汇",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "software",
+    "publishedAt": "2026-12-13T14:51:10.700Z",
+    "fetchedAt": "2026-12-14T00:06:15.105Z",
+    "eventKey": "openai-篇数学手稿-涉及abc猜想与扩展黎曼猜想",
+    "normalizedTitle": "openai 发布 12 篇数学手稿 涉及abc猜想与扩展黎曼猜想",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 格隆汇"
+    ],
+    "preFilterScore": 140.7971734707
+  },
+  {
+    "id": "folo-1420311435514150914",
+    "title": "Anthropic CEO 遇重大决策会向自己养的马倾诉梳理思路",
+    "url": "https://readhub.cn/topic/8ynjTtLDyvV",
+    "content": "全球顶级 AI 公司 Anthropic 的 CEO 达里奥・阿莫迪（Dario Amodei）有个特殊的决策习惯：遇到棘手的重大决定时，会向自己在意大利度假住所养的马 Calypso 倾诉问题并观察它的反应，称这种方式虽听起来疯狂却出奇有效，本质是借和马互动让自己平静下来…",
+    "source": "Readhub - 每日早报 - 虎嗅网",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "ai",
+    "publishedAt": "2026-12-13T14:49:48.135Z",
+    "fetchedAt": "2026-12-14T00:06:15.105Z",
+    "eventKey": "anthropic-ceo-遇重大决策会向自己养的马倾诉梳理思路",
+    "normalizedTitle": "anthropic ceo 遇重大决策会向自己养的马倾诉梳理思路",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 虎嗅网"
+    ],
+    "preFilterScore": 139.797173388135
+  },
+  {
+    "id": "folo-1420311435514150915",
+    "title": "苹果 2026 年新品入门配置全买约 49 万元",
+    "url": "https://readhub.cn/topic/8yp804j0cSV",
+    "content": "有估算统计了苹果 2026 年全年新品的采购成本，按各产品入门配置统计，不同芯片、尺寸版本分别计入，不含 Apple Watch，若每类新品都购买，总账单为 73203 美元，约合人民币 48.9 万元，该金额是全年新品采购总额，并非配齐一套日常设备的花费。其中 Mac…",
+    "source": "Readhub - 每日早报 - 快科技",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "tech",
+    "publishedAt": "2026-12-13T14:46:30.904Z",
+    "fetchedAt": "2026-12-14T00:06:15.105Z",
+    "eventKey": "2026-年新品入门配置全买约",
+    "normalizedTitle": "苹果 2026 年新品入门配置全买约 49 万元",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 快科技"
+    ],
+    "preFilterScore": 137.797173190904
+  },
+  {
+    "id": "folo-1419813222008926213",
+    "title": "Gpt Astra 6.3 初体验, 3 倍用量是真耐造啊",
+    "url": "https://www.v2ex.com/t/1264358#reply2",
+    "content": "最近一直在把曾经从 folotoy 的基于 esp32 搞的替换主板逆向换成自己的固件, 之前用 gpt 6.2 astra 基本上已经实现了, 特别是在得到 6.3 可能发布的消息后一直在用 max 蹬这个事情, 顺利在 6.3 发布前搞到只有 4%的余额, 然后押宝中了…",
+    "source": "V2EX - 技术 - netox",
+    "sourceId": "folo-ai-list-54831913290792960",
+    "category": "ai",
+    "publishedAt": "2026-12-13T14:24:19.257Z",
+    "fetchedAt": "2026-12-14T00:06:15.105Z",
+    "eventKey": "gpt-astra-初体验-倍用量是真耐造啊",
+    "normalizedTitle": "gpt astra 6 3 初体验 3 倍用量是真耐造啊",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "V2EX - 技术 - netox"
+    ],
+    "preFilterScore": 49.797171859257
+  },
+  {
+    "id": "folo-1419769953149423618",
+    "title": "Apple's password reset is offline with error 503",
+    "url": "https://iforgot.apple.com/",
+    "content": "Apple's password reset service is offline with error 503. This article includes comments from Hacker News regarding the outage.",
+    "source": "Hacker News",
+    "sourceId": "folo-ai-list-52325519371718656",
+    "category": "tech",
+    "publishedAt": "2026-12-13T12:37:27.217Z",
+    "fetchedAt": "2026-12-14T00:06:15.105Z",
+    "eventKey": "apple-password-reset-offline-error-503",
+    "normalizedTitle": "apple s password reset is offline with error 503",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Hacker News"
+    ],
+    "preFilterScore": 38.797165447217
+  },
+  {
+    "id": "folo-1419591130709659658",
+    "title": "antoniaci/blackbird",
+    "url": "https://github.com/antoniaci/blackbird",
+    "content": "Blackbird is an OSINT tool written in Python that searches for accounts by username and email across social networks.",
+    "source": "Trending repositories on GitHub today · GitHub - antoniaci",
+    "sourceId": "folo-ai-list-41461870197170196",
+    "category": "software",
+    "publishedAt": "2026-12-13T11:20:39.031Z",
+    "fetchedAt": "2026-12-14T00:06:15.105Z",
+    "eventKey": "antoniaci-blackbird",
+    "normalizedTitle": "antoniaci blackbird",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Trending repositories on GitHub today · GitHub - antoniaci"
+    ],
+    "preFilterScore": 118.797160839031
+  },
+  {
+    "id": "folo-1419591130709659659",
+    "title": "abhinavxd/libredesk",
+    "url": "https://github.com/abhinavxd/libredesk",
+    "content": "Libredesk is an open-source, self-hosted customer support desk distributed as a single binary. Written in Go, it serves as a lightweight alternative to Intercom, Zendesk, and Chatwoot.",
+    "source": "Trending repositories on GitHub today · GitHub - abhinavxd",
+    "sourceId": "folo-ai-list-41461870197170196",
+    "category": "software",
+    "publishedAt": "2026-12-13T11:20:39.030Z",
+    "fetchedAt": "2026-12-14T00:06:15.105Z",
+    "eventKey": "abhinavxd-libredesk",
+    "normalizedTitle": "abhinavxd libredesk",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Trending repositories on GitHub today · GitHub - abhinavxd"
+    ],
+    "preFilterScore": 185.79716083903
+  },
+  {
+    "id": "folo-1420311435514150916",
+    "title": "王兴减持理想超 1866 万股，黄峥拟减持拼多多 380 万股",
+    "url": "https://readhub.cn/topic/8yp2wGaNdmK",
+    "content": "美团创始人王兴与拼多多创始人黄峥均出现减持旗下相关股份的动作。王兴通过其控制的持股平台 Zijin Global Inc.，在 2026 年 12 月 1 日至 10 日期间，连续 8 个交易日卖出理想汽车 A 类普通股，总计卖出约 1866.82 万股，套现总金额约 1.06…",
+    "source": "Readhub - 每日早报 - 36Kr",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "tech",
+    "publishedAt": "2026-12-13T11:02:09.981Z",
+    "fetchedAt": "2026-12-14T00:06:15.105Z",
+    "eventKey": "王兴减持理想超-1866-黄峥拟减持拼多多-380",
+    "normalizedTitle": "王兴减持理想超 1866 万股 黄峥拟减持拼多多 380 万股",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 36Kr"
+    ],
+    "preFilterScore": 141.797159729981
+  },
+  {
+    "id": "folo-1419591065043632128",
+    "title": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP",
+    "url": "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU",
+    "content": "Tim Roughgarden discusses the P vs. NP problem and its relevance to AI and cryptography. He explains that P vs. NP asks whether problems easy to verify are also easy to solve. To avoid zero-sum views on algorithmic versus cryptographic progress, he uses Russell Impagliazzo's \"Five Worlds\" framework. This model outlines five possible computational realities with concrete implications for AI and security, helping distinguish between current opportunities and theoretical limitations.",
+    "source": "The a16z Show - content+a16zpodcast@a16z.com (Sonal Chokshi, Tim Roughgarden)",
+    "sourceId": "folo-ai-list-43255084704601095",
+    "category": "investment",
+    "publishedAt": "2026-12-13T11:00:00.837Z",
+    "fetchedAt": "2026-12-14T00:06:15.105Z",
+    "eventKey": "five-worlds-computing-tim-roughgarden",
+    "normalizedTitle": "the five worlds of computing tim roughgarden on p vs np",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "The a16z Show - content+a16zpodcast@a16z.com (Sonal Chokshi, Tim Roughgarden)"
+    ],
+    "preFilterScore": 486.797159600837
+  },
+  {
+    "id": "folo-1419667627248115712",
+    "title": "一瓶水能聊 23 年，为啥他们都说 AI 费水？",
+    "url": "https://www.36kr.com/p/4110512196355591",
+    "content": "The article asks why artificial intelligence is said to consume large amounts of water when a single bottle of water can sustain a conversation for 23 years.",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "ai",
+    "publishedAt": "2026-12-13T10:30:13.034Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "一瓶水能聊-为啥他们都说",
+    "normalizedTitle": "一瓶水能聊 23 年 为啥他们都说 ai 费水",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 158.797157813034
+  },
+  {
+    "id": "folo-1420311435514150917",
+    "title": "MiniMax 订阅上线 DeepSeek Flash 模型",
+    "url": "https://readhub.cn/topic/8ypCEACsl4S",
+    "content": "MiniMax 宣布 M Plan 订阅套餐除自有模型外，正式支持自部署的 DeepSeek Flash 模型，用户可在 MiniMax Code 及任何 Agent 工具中直接使用。API 价格与 DeepSeek 官方刊例价完全一致，100% 对齐峰谷分时定价，M Plan…",
+    "source": "Readhub - 每日早报 - 界面",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "ai",
+    "publishedAt": "2026-12-13T09:57:15.450Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "minimax-订阅上线-deepseek-flash",
+    "normalizedTitle": "minimax 订阅上线 deepseek flash 模型",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 界面"
+    ],
+    "preFilterScore": 141.79715583545
+  },
+  {
+    "id": "folo-1419492605216849920",
+    "title": "用 AI 评判 2026 年最佳和最差预测",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/using-ai-to-grade-the-best-and-worst-predictions-of-2026",
+    "content": "Using AI to Grade the Best and Worst Predictions of 2026 (www.bloomberg.com) 12-13",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-13T09:11:38.507Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "2026-年最佳和最差预测",
+    "normalizedTitle": "用 ai 评判 2026 年最佳和最差预测",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 83.797153098507
+  },
+  {
+    "id": "folo-1419462426914373633",
+    "title": "成都警方介入调查“电影《狂徒末路》剧组伪造公章、持虚假文件违规调用警力” | 原文",
+    "url": "https://t.me/wxbyg/8782",
+    "content": "Chengdu police are investigating the film crew of \"Bandit's End\" for forging official seals, using false documents, and improperly mobilizing police resources. The Public Security Bureau's News and Media Center issued a statement confirming the crew falsely used its name to send letters. Reports also indicate the claim that the film was produced by a state-owned enterprise is untrue.",
+    "source": "微信搬运工 - Telegram Channel",
+    "sourceId": "folo-ai-list-53366652701156355",
+    "category": "social",
+    "publishedAt": "2026-12-13T08:44:57.094Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "成都警方介入调查“电影-狂徒末路-剧组伪造公章-持虚假文件违规调用警力”",
+    "normalizedTitle": "成都警方介入调查“电影 狂徒末路 剧组伪造公章 持虚假文件违规调用警力” 原文",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "微信搬运工 - Telegram Channel"
+    ],
+    "preFilterScore": 297.797151497094
+  },
+  {
+    "id": "folo-1419492605216849921",
+    "title": "欧洲电力市场动荡的一周为冬季敲响警钟",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
+    "content": "Europe's Turbulent Week in Power Markets Is a Warning for Winter (www.bloomberg.com) 12-13",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "business",
+    "publishedAt": "2026-12-13T08:23:29.786Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "欧洲电力市场动荡的一周为冬季敲响警钟",
+    "normalizedTitle": "欧洲电力市场动荡的一周为冬季敲响警钟",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 91.797150209786
+  },
+  {
+    "id": "folo-1419492605216849922",
+    "title": "特朗普称普京将通过“Zoom”参加G20峰会，泽连斯基被晾在一旁",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy",
+    "content": "Trump Says Putin Will 'Zoom' Into G20, Sidelining Zelenskyy (www.bloomberg.com) 12-13",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-13T08:23:29.783Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "特朗普称普京将通过“zoom”参加g20峰会-泽连斯基被晾在一旁",
+    "normalizedTitle": "特朗普称普京将通过“zoom”参加g20峰会 泽连斯基被晾在一旁",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 86.797150209783
+  },
+  {
+    "id": "folo-1419475604058578944",
+    "title": "人工智能如何帮助老板们“攻克”圣诞节",
+    "url": "https://www.ft.com/content/39f01a38-644d-4765-bfff-d9949eb7c6a6?syn-25a6b1a6=1",
+    "content": "How AI is helping bosses hack Christmas (www.ft.com) 12-13",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "ai",
+    "publishedAt": "2026-12-13T08:23:29.715Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "人工智能如何帮助老板们“攻克”圣诞节",
+    "normalizedTitle": "人工智能如何帮助老板们“攻克”圣诞节",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 59.797150209715
+  },
+  {
+    "id": "folo-1419492605216849923",
+    "title": "普京原本意在占领乌克兰，如今却试图摧毁它",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/putin-set-out-to-capture-ukraine-now-he-s-trying-to-destroy-it",
+    "content": "Putin Set Out to Capture Ukraine, Now He's Trying to Destroy It (www.bloomberg.com) 12-13",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-13T08:11:13.645Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "普京原本意在占领乌克兰-如今却试图摧毁它",
+    "normalizedTitle": "普京原本意在占领乌克兰 如今却试图摧毁它",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 90.797149473645
+  },
+  {
+    "id": "folo-1419716209133150208",
+    "title": "如何利用 AI 打造你的\"不公平优势\"",
+    "url": "https://www.36kr.com/p/4073560957326213",
+    "content": "The material explains how to use artificial intelligence to create an unfair advantage.",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "ai",
+    "publishedAt": "2026-12-13T08:09:53.424Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "如何利用-打造你的-不公平优势",
+    "normalizedTitle": "如何利用 ai 打造你的 不公平优势",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 88.797149393424
+  },
+  {
+    "id": "folo-1419391483131101184",
+    "title": "中国详述财政重点，着手清理逾期欠款",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/china-details-fiscal-priorities-sets-out-to-clear-overdue-bills",
+    "content": "China Details Fiscal Priorities, Sets Out to Clear Overdue Bills (www.bloomberg.com) 12-13",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-13T07:51:40.140Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "中国详述财政重点-着手清理逾期欠款",
+    "normalizedTitle": "中国详述财政重点 着手清理逾期欠款",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 91.79714830014
+  },
+  {
+    "id": "folo-1419391483131101185",
+    "title": "马来西亚砂拉越的自治诉求因选举获胜而获得助力",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/malaysia-s-sarawak-autonomy-push-gains-momentum-after-poll-win",
+    "content": "Malaysia's Sarawak Autonomy Push Gets Boost From Poll Win (www.bloomberg.com) 12-13",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "tech",
+    "publishedAt": "2026-12-13T07:51:40.137Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "马来西亚砂拉越的自治诉求因选举获胜而获得助力",
+    "normalizedTitle": "马来西亚砂拉越的自治诉求因选举获胜而获得助力",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 84.797148300137
+  },
+  {
+    "id": "folo-1420311435514150918",
+    "title": "苹果首款折叠屏手机开售六周国内销量约 57 万台",
+    "url": "https://readhub.cn/topic/8yoz0YCUsvu",
+    "content": "截至 2026 年 11 月 29 日（第 48 周），苹果首款折叠屏机型 iPhone Duo 国内市场累计销量约 57.07 万台。该机于 10 月 23 日启动销售，首销四天销量接近 20 万台，起售价 15999 元。iPhone Duo 采用双态设计…",
+    "source": "Readhub - 每日早报 - IT 之家",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "tech",
+    "publishedAt": "2026-12-13T07:51:06.257Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "苹果首款折叠屏手机开售六周国内销量约",
+    "normalizedTitle": "苹果首款折叠屏手机开售六周国内销量约 57 万台",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - IT 之家"
+    ],
+    "preFilterScore": 132.797148266257
+  },
+  {
+    "id": "folo-1419477984779100160",
+    "title": "200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究",
+    "url": "https://www.36kr.com/p/4110345211397635",
+    "content": "More than 200 cryptographers signed an open letter urging OpenAI and Anthropic to allow independent cryptographic research on their AI models.",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "investment",
+    "publishedAt": "2026-12-13T07:39:33.653Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "200多名密码学者发联名信-要求openai与anthropic放开密码研究",
+    "normalizedTitle": "200多名密码学者发联名信 要求openai与anthropic放开密码研究",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 143.797147573653
+  },
+  {
+    "id": "folo-1419285219550076928",
+    "title": "快餐连锁店瞄准冰饮，吸引Z世代",
+    "url": "https://www.ft.com/content/1d84b146-d1e6-46cc-bed0-63df3de6bbbd?syn-25a6b1a6=1",
+    "content": "Fast-food chains look to iced drinks to bring in Gen Z (www.ft.com) 12-13",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "tech",
+    "publishedAt": "2026-12-13T05:27:33.184Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "快餐连锁店瞄准冰饮-吸引z世代",
+    "normalizedTitle": "快餐连锁店瞄准冰饮 吸引z世代",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 74.797139653184
+  },
+  {
+    "id": "folo-1419285219550076929",
+    "title": "预计加迪·艾森科特将对伊朗采取更具“战略性”的态度",
+    "url": "https://www.ft.com/content/85ddf31e-8496-4bab-ad63-5db2f6920cba?syn-25a6b1a6=1",
+    "content": "Gadi Eisenkot expected to take more ‘strategic’ approach to Iran (www.ft.com) 12-13",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "tech",
+    "publishedAt": "2026-12-13T05:27:33.121Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "预计加迪·艾森科特将对伊朗采取更具“战略性”的态度",
+    "normalizedTitle": "预计加迪·艾森科特将对伊朗采取更具“战略性”的态度",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 84.797139653121
+  },
+  {
+    "id": "folo-1419285219550076930",
+    "title": "挑战玛丽娜·勒庞的法国自由市场激进派",
+    "url": "https://www.ft.com/content/2604e18c-4fb1-45b5-b458-b74fc6fea305?syn-25a6b1a6=1",
+    "content": "France’s free-market radical taking on Marine Le Pen (www.ft.com) 12-13",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "business",
+    "publishedAt": "2026-12-13T05:27:33.051Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "挑战玛丽娜·勒庞的法国自由市场激进派",
+    "normalizedTitle": "挑战玛丽娜·勒庞的法国自由市场激进派",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 72.797139653051
+  },
+  {
+    "id": "folo-1419285219550076931",
+    "title": "阿斯利康接近达成一笔100亿美元交易，收购罕见病生物技术公司Rhythm",
+    "url": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1",
+    "content": "AstraZeneca nears 10bn deal to buy rare disease biotech Rhythm (www.ft.com) 12-13",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "tech",
+    "publishedAt": "2026-12-13T05:27:32.987Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "阿斯利康接近达成一笔100亿美元交易-收购罕见病生物技术公司rhythm",
+    "normalizedTitle": "阿斯利康接近达成一笔100亿美元交易 收购罕见病生物技术公司rhythm",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 82.797139652987
+  },
+  {
+    "id": "folo-1419285219550076932",
+    "title": "X世代是美国政治中被遗忘的夹心一代吗？",
+    "url": "https://www.ft.com/content/c56c6460-17d8-45c9-a390-a3afa9c7a34d?syn-25a6b1a6=1",
+    "content": "Is Gen X the forgotten middle child of US politics? (www.ft.com) 12-13",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "social",
+    "publishedAt": "2026-12-13T05:27:32.917Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "x世代是美国政治中被遗忘的夹心一代吗",
+    "normalizedTitle": "x世代是美国政治中被遗忘的夹心一代吗",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 71.797139652917
+  },
+  {
+    "id": "folo-1419285219550076933",
+    "title": "“听特朗普讲话，微笑，然后离开”：迈阿密G20峰会的浮华与低预期",
+    "url": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1",
+    "content": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20 (www.ft.com) 12-13",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "tech",
+    "publishedAt": "2026-12-13T05:27:32.845Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "“听特朗普讲话-然后离开”-迈阿密g20峰会的浮华与低预期",
+    "normalizedTitle": "“听特朗普讲话 微笑 然后离开” 迈阿密g20峰会的浮华与低预期",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 96.797139652845
+  },
+  {
+    "id": "folo-1419285219550076934",
+    "title": "欧洲奢侈品巨头如何在中国折戟",
+    "url": "https://www.ft.com/content/599a816b-f04a-4588-a8a7-e83915487796?syn-25a6b1a6=1",
+    "content": "European luxury brands are losing ground in China due to weak domestic demand, intense local competition, and shifting consumer preferences away from traditional Western labels.",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "tech",
+    "publishedAt": "2026-12-13T05:27:32.760Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "欧洲奢侈品巨头如何在中国折戟",
+    "normalizedTitle": "欧洲奢侈品巨头如何在中国折戟",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 178.79713965276
+  },
+  {
+    "id": "folo-1419285219550076935",
+    "title": "人工智能热潮推动电脑价格创纪录上涨",
+    "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
+    "content": "AI boom drives record rise in computer prices (www.ft.com) 12-13",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "ai",
+    "publishedAt": "2026-12-13T05:27:32.698Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "人工智能热潮推动电脑价格创纪录上涨",
+    "normalizedTitle": "人工智能热潮推动电脑价格创纪录上涨",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 65.797139652698
+  },
+  {
+    "id": "folo-1419285219550076936",
+    "title": "伊朗正逐渐失去对其代理武装的控制",
+    "url": "https://www.ft.com/content/9ae0a86f-c0d3-494b-848e-810a47b06fdc",
+    "content": "Iran is losing control of its proxies (www.ft.com) 12-13",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "tech",
+    "publishedAt": "2026-12-13T05:27:32.626Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "伊朗正逐渐失去对其代理武装的控制",
+    "normalizedTitle": "伊朗正逐渐失去对其代理武装的控制",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 57.797139652626
+  },
+  {
+    "id": "folo-1419285219550076937",
+    "title": "圣诞贺卡和 YouTube 视频：英国改革党的媒体攻势",
+    "url": "https://www.ft.com/content/bd09e4b6-1927-4538-9ed1-687f71405348?syn-25a6b1a6=1",
+    "content": "Christmas cards and YouTube videos: Reform UK’s media blitz (www.ft.com) 12-13",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "tech",
+    "publishedAt": "2026-12-13T05:27:32.556Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "圣诞贺卡和-youtube-英国改革党的媒体攻势",
+    "normalizedTitle": "圣诞贺卡和 youtube 视频 英国改革党的媒体攻势",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 79.797139652556
+  },
+  {
+    "id": "folo-1419285219550076938",
+    "title": "市场份额争夺战中，英国汽油车的折扣力度大于电动汽车",
+    "url": "https://www.ft.com/content/54e7396b-b02a-4b04-b720-6a73dd9ccbb5?syn-25a6b1a6=1",
+    "content": "UK petrol cars discounted more heavily than EVs amid battle for market share (www.ft.com) 12-13",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "business",
+    "publishedAt": "2026-12-13T05:27:32.486Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "市场份额争夺战中-英国汽油车的折扣力度大于电动汽车",
+    "normalizedTitle": "市场份额争夺战中 英国汽油车的折扣力度大于电动汽车",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 96.797139652486
+  },
+  {
+    "id": "folo-1419285219550076939",
+    "title": "欧洲在达沃斯争取一席之地，以抗衡美国的主导地位",
+    "url": "https://www.ft.com/content/ea4c9d48-1f27-4aac-ab09-584ddf9bddfd?syn-25a6b1a6=1",
+    "content": "Europe vies for space at Davos to counter US dominance (www.ft.com) 12-13",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "tech",
+    "publishedAt": "2026-12-13T05:27:32.417Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "欧洲在达沃斯争取一席之地-以抗衡美国的主导地位",
+    "normalizedTitle": "欧洲在达沃斯争取一席之地 以抗衡美国的主导地位",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 74.797139652417
+  },
+  {
+    "id": "folo-1419477984779100161",
+    "title": "OpenAI震撼首发！AI开始创造人类读不懂的数学理论了",
+    "url": "https://www.36kr.com/p/4110135068083969",
+    "content": "OpenAI has released an AI capable of generating mathematical theories that humans cannot understand.",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "software",
+    "publishedAt": "2026-12-13T04:38:32.073Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "openai震撼首发-ai开始创造人类读不懂的数学理论了",
+    "normalizedTitle": "openai震撼首发 ai开始创造人类读不懂的数学理论了",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 101.797136712073
+  },
+  {
+    "id": "folo-1419477984779100162",
+    "title": "AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活",
+    "url": "https://www.36kr.com/p/4110163670681093",
+    "content": "GPT-6.2 has independently developed scientific research tools using Nobel Prize-winning technology, automating tasks that previously required weeks of human labor.",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "ai",
+    "publishedAt": "2026-12-13T04:35:31.264Z",
+    "fetchedAt": "2026-12-14T00:06:19.346Z",
+    "eventKey": "ai开始自己造科研工具了-gpt-6-2啃下诺奖技术几周苦活",
+    "normalizedTitle": "ai开始自己造科研工具了 gpt-6 2啃下诺奖技术几周苦活",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 164.797136531264
+  },
+  {
+    "id": "folo-1420311435514150919",
+    "title": "美国升级半导体出口管制：下一代芯片背面供电技术、量子计算设备均被纳入",
+    "url": "https://readhub.cn/topic/8yn1C7GaY1b",
+    "content": "美国商务部工业与安全局公布新一轮出口管制措施，将四类先进量子计算与半导体技术纳入全球出口许可管理，新规 12 月 15 日正式发布并生效。其中最受 AI 芯片行业关注的是背面供电技术，该技术将供电线路移至晶圆背面，可减少布线拥堵和电力损耗，提升晶体管性能与逻辑密度，是英特尔…",
+    "source": "Readhub - 每日早报 - 格隆汇",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "ai",
+    "publishedAt": "2026-12-13T04:15:35.050Z",
+    "fetchedAt": "2026-12-14T00:06:19.347Z",
+    "eventKey": "美国升级半导体出口管制-下一代芯片背面供电技术-量子计算设备均被纳入",
+    "normalizedTitle": "美国升级半导体出口管制 下一代芯片背面供电技术 量子计算设备均被纳入",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 格隆汇"
+    ],
+    "preFilterScore": 139.79713533505
+  },
+  {
+    "id": "folo-1419152651777400832",
+    "title": "升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验",
+    "url": "https://www.36kr.com/p/4109996474893827",
+    "content": "OpenAI published 12 papers claiming AI proved an upgraded Riemann Hypothesis, with MIT mathematicians currently verifying the results.",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "ai",
+    "publishedAt": "2026-12-13T01:51:39.198Z",
+    "fetchedAt": "2026-12-14T00:06:19.347Z",
+    "eventKey": "升级版黎曼猜想被ai证明-openai连甩12篇论文攻向数学圣杯-mit数学家火速核验",
+    "normalizedTitle": "升级版黎曼猜想被ai证明 openai连甩12篇论文攻向数学圣杯 mit数学家火速核验",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 135.797126699198
+  },
+  {
+    "id": "folo-1420311435514150920",
+    "title": "200 余名密码学专家联名反对 AI 平台限制密码学研究",
+    "url": "https://readhub.cn/topic/8yoc8nEA6Hf",
+    "content": "200 多名密码学专家和学者组成的团体，抨击 Anthropic 在其 AI 平台上限制某些类型密码学研究的举措。该团体在公开信中称，这些限制严重妨碍了他们测试作为互联网私人通信基础的加密系统的能力。如今这类密码学研究只有 AI 实验室才有能力开展…",
+    "source": "Readhub - 每日早报 - 格隆汇",
+    "sourceId": "folo-ai-list-52347176714948614",
+    "category": "ai",
+    "publishedAt": "2026-12-13T01:45:20.694Z",
+    "fetchedAt": "2026-12-14T00:06:19.347Z",
+    "eventKey": "200-余名密码学专家联名反对-平台限制密码学研究",
+    "normalizedTitle": "200 余名密码学专家联名反对 ai 平台限制密码学研究",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "Readhub - 每日早报 - 格隆汇"
+    ],
+    "preFilterScore": 126.797126320694
+  },
+  {
+    "id": "folo-1419445582522384386",
+    "title": "AI的影响",
+    "url": "https://xueqiu.com/6623660105/420835634",
+    "content": "本文节选自大愚基金致投资人信。 2026年9月\n\n各位投资人，\n\n大家好！\n\n我最近在学习两个典型的AI影响传统商业的案例，跟大家分享一下。\n\n一个是Claude跟Salesforce（NYSE: CRM）的合作，合作的新产品叫Salesforce in Claude，Claude 变成…",
+    "source": "热帖 - 雪球 - 刘成岗",
+    "sourceId": "folo-ai-list-53033422584152064",
+    "category": "investment",
+    "publishedAt": "2026-12-13T01:40:10.509Z",
+    "fetchedAt": "2026-12-14T00:06:19.347Z",
+    "eventKey": "ai的影响",
+    "normalizedTitle": "ai的影响",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "热帖 - 雪球 - 刘成岗"
+    ],
+    "preFilterScore": 56.797126010509
+  },
+  {
+    "id": "folo-1419064535792144384",
+    "title": "2026-12-13 Hacker News Top Stories",
+    "url": "https://supertechfans.com/cn/post/2026-12-13-HackerNews/",
+    "content": "OpenAI launched GPT‑6.3 Astra with tripled usage limits and persistent reasoning for long tasks. Dan Shapiro found AI models sometimes insert guessed prices into search queries to confirm their conclusions. Abi Olvera described diplomats using indirect sales data to verify slow official statistics. Project Nightcrawler reported the death of Windows researcher MSNightmare without independent confirmation. Portable Markdown packages text, styles, fonts, and images into one editable .pmd file. A user claimed Claude stopped a task after viewing their download directory over Kindle DRM concerns, though no logs were provided. Artificial Analysis rated GPT‑6.3 Astra slightly below Claude Fable 5.2 at about one-quarter of the per-task cost. Dan Elton scanned 8 million papers for undisclosed random number sequences, flagging 419 for review without proving misconduct. Apple removed a 40 percent service subscription metric in some U.S. stores after",
+    "source": "HackerNews每日摘要 on SuperTechFans",
+    "sourceId": "folo-ai-list-41359648684677132",
+    "category": "ai",
+    "publishedAt": "2026-12-13T01:21:53.823Z",
+    "fetchedAt": "2026-12-14T00:06:19.347Z",
+    "eventKey": "2026-12-13-hacker-news-top-stories",
+    "normalizedTitle": "2026-12-13 hacker news top stories",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "HackerNews每日摘要 on SuperTechFans"
+    ],
+    "preFilterScore": 601.797124913823
+  },
+  {
+    "id": "folo-1419517562080649221",
+    "title": "中国公司全球化周报｜袁记食品登陆港交所 / 雷鸟创新宣布完成数亿元C轮融资",
+    "url": "https://www.36kr.com/p/4109965787678464",
+    "content": "中国公司全球化周报｜袁记食品登陆港交所 / 雷鸟创新宣布完成数亿元C轮融资",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "business",
+    "publishedAt": "2026-12-13T01:14:07.545Z",
+    "fetchedAt": "2026-12-14T00:06:19.347Z",
+    "eventKey": "中国公司全球化周报｜袁记食品登陆港交所-雷鸟创新宣布完成数亿元c轮融资",
+    "normalizedTitle": "中国公司全球化周报｜袁记食品登陆港交所 雷鸟创新宣布完成数亿元c轮融资",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 38.797124447545
+  },
+  {
+    "id": "folo-1419217722008330241",
+    "title": "如何在喧嚣的世界里推销自己",
+    "url": "https://www.36kr.com/p/4071802669650824",
+    "content": "This material discusses how to market oneself in a noisy world.",
+    "source": "36氪 - 24小时热榜",
+    "sourceId": "folo-ai-list-41489882518602759",
+    "category": "business",
+    "publishedAt": "2026-12-13T00:00:59.267Z",
+    "fetchedAt": "2026-12-14T00:06:19.347Z",
+    "eventKey": "如何在喧嚣的世界里推销自己",
+    "normalizedTitle": "如何在喧嚣的世界里推销自己",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "36氪 - 24小时热榜"
+    ],
+    "preFilterScore": 64.797120059267
+  },
+  {
+    "id": "folo-1419737675782356992",
+    "title": "Verre 0.6.7 发布，支持离线图表预览、数据目录迁移与超长会话流畅渲染",
+    "url": "https://www.oschina.net/news/504242",
+    "content": "开源 AI 编程命令行客户端 Verre 已发布 0.6.7（涵盖 0.6.1 至 0.6.7 更新），并已收录进 Agent Client Protocol（ACP）官方客户端名录。Verre 基于 Rust 和系统原生 WebView（Tauri 2），主程序约 14 MB…",
+    "source": "开源中国-全部 - osc_6776891770",
+    "sourceId": "folo-ai-list-240737517462121472",
+    "category": "software",
+    "publishedAt": "2026-12-12T23:40:23.060Z",
+    "fetchedAt": "2026-12-14T00:06:19.347Z",
+    "eventKey": "verre-支持离线图表预览-数据目录迁移与超长会话流畅渲染",
+    "normalizedTitle": "verre 0 6 7 发布 支持离线图表预览 数据目录迁移与超长会话流畅渲染",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "开源中国-全部 - osc_6776891770"
+    ],
+    "preFilterScore": 141.79711882306
+  },
+  {
+    "id": "folo-1418892707673055232",
+    "title": "加拿大和印度签署协议，将95%的关税削减或降低",
+    "url": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1",
+    "content": "Canada and India sign deal to cut or lower 95% of tariffs (www.ft.com) 12-13",
+    "source": "金融时报",
+    "sourceId": "folo-ai-list-41446022334078980",
+    "category": "politics",
+    "publishedAt": "2026-12-12T23:35:38.885Z",
+    "fetchedAt": "2026-12-14T00:06:19.347Z",
+    "eventKey": "加拿大和印度签署协议-将95-的关税削减或降低",
+    "normalizedTitle": "加拿大和印度签署协议 将95 的关税削减或降低",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "金融时报"
+    ],
+    "preFilterScore": 77.797118538885
+  },
+  {
+    "id": "folo-1418715848888975360",
+    "title": "尽管不良贷款波动，AI仍推动软件债务出现局部收益",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
+    "content": "AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings (www.bloomberg.com) 12-13",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-12T20:23:33.236Z",
+    "fetchedAt": "2026-12-14T00:06:26.993Z",
+    "eventKey": "尽管不良贷款波动-ai仍推动软件债务出现局部收益",
+    "normalizedTitle": "尽管不良贷款波动 ai仍推动软件债务出现局部收益",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 98.797107013236
+  },
+  {
+    "id": "folo-1419468131453009924",
+    "title": "之前准备的稿子",
+    "url": "https://xueqiu.com/2093337947/420829598",
+    "content": "由于时间有限，就没有按照稿子说，这里发一下完整版 1. 自我介绍和投资风格\n我的体系就是低估加风口。万物皆是时空，股票价值拆开两块：低估是空间价值，是安全垫，先控回撤、拿赔率；风口、业绩、产业催化是时间价值，用来压缩等待周期，提高资金效率。\n我不长期死扛深价值，也不裸追无安全边际的题材…",
+    "source": "热帖 - 雪球 - 边城浪子1986",
+    "sourceId": "folo-ai-list-53033422584152064",
+    "category": "investment",
+    "publishedAt": "2026-12-12T17:36:20.252Z",
+    "fetchedAt": "2026-12-14T00:06:26.993Z",
+    "eventKey": "之前准备的稿子",
+    "normalizedTitle": "之前准备的稿子",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "热帖 - 雪球 - 边城浪子1986"
+    ],
+    "preFilterScore": 55.797096980252
+  },
+  {
+    "id": "folo-1418479221943992323",
+    "title": "Nscale宏大的AI计划在艰难的一周后开始瓦解",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-12/nscale-s-big-ai-plans-start-to-unravel-after-a-rough-week",
+    "content": "Nscale's Big AI Plans Start to Unravel After a Rough Week (www.bloomberg.com) 12-13",
+    "source": "彭博社最新报道",
+    "sourceId": "folo-ai-list-70844804758158336",
+    "category": "ai",
+    "publishedAt": "2026-12-12T16:08:03.310Z",
+    "fetchedAt": "2026-12-14T00:06:26.993Z",
+    "eventKey": "nscale宏大的ai计划在艰难的一周后开始瓦解",
+    "normalizedTitle": "nscale宏大的ai计划在艰难的一周后开始瓦解",
+    "duplicateCount": 1,
+    "sourceCount": 1,
+    "representativeSources": [
+      "彭博社最新报道"
+    ],
+    "preFilterScore": 84.79709168331
+  }
+]
